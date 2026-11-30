@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8" />
+<title>REN Renewal 2027</title>
+<style>
+  @font-face { font-family: "League Gothic"; src: url("img/league-gothic.woff2") format("woff2"); }
+  @font-face { font-family: "Montserrat"; src: url("img/montserrat.woff2") format("woff2"); font-weight: 100 900; }
+  :root { --deep: #082720; --green: #0E3D31; --gold: #E3B866; --gold-d: #C99A45; --ink: #FFFFFF; --soft: rgba(255,255,255,.78); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--deep); }
+  body { position: relative; font-family: "Montserrat", sans-serif; color: var(--ink); }
+
+  #bg { position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 600px at 85% -5%, rgba(227,184,102,.16), transparent 60%),
+      linear-gradient(170deg, var(--green) 0%, var(--deep) 70%); }
+  /* faint geometric lattice, echoing the logo's octagon */
+  #pattern { position: absolute; inset: 0; opacity: .05;
+    background-image:
+      linear-gradient(45deg, #fff 1px, transparent 1px),
+      linear-gradient(-45deg, #fff 1px, transparent 1px);
+    background-size: 56px 56px; }
+  #mark-bg { position: absolute; right: -170px; top: 380px; width: 620px; opacity: .035; }
+
+  /* header */
+  #head { position: absolute; left: 72px; right: 72px; top: 64px; display: flex; gap: 40px; align-items: center; }
+  #logo { width: 150px; flex: none; }
+  #title .kick { font-weight: 800; font-size: 22px; letter-spacing: 6px; color: var(--gold); display: flex; align-items: center; gap: 14px; }
+  #title .kick i { width: 44px; height: 4px; background: var(--gold); }
+  #title h1 { font-family: "League Gothic", sans-serif; font-weight: 400; line-height: .9; letter-spacing: 1px; margin-top: 10px; }
+  #title h1 .a { display: block; font-size: 64px; white-space: nowrap; }
+  #title h1 .b { display: block; font-size: 116px; white-space: nowrap; }
+  #title h1 .b em { font-style: normal; color: var(--gold); }
+
+  #rule { position: absolute; left: 72px; right: 72px; top: 292px; height: 2px;
+    background: linear-gradient(to right, var(--gold), rgba(227,184,102,0)); }
+
+  /* steps */
+  #steps { position: absolute; left: 72px; right: 72px; top: 326px; }
+  #steps::before { content: ""; position: absolute; left: 35px; top: 36px; bottom: 60px; width: 3px;
+    background: repeating-linear-gradient(to bottom, rgba(227,184,102,.55) 0 10px, transparent 10px 18px); }
+  .step { position: relative; display: flex; gap: 28px; align-items: flex-start; min-height: 130px; }
+  .num { width: 72px; height: 72px; flex: none; border-radius: 50%; border: 3px solid var(--gold);
+    background: var(--deep); color: var(--gold); display: grid; place-items: center;
+    font-family: "League Gothic", sans-serif; font-size: 46px; line-height: 1; padding-top: 2px; position: relative; z-index: 1; }
+  .txt { padding-top: 6px; }
+  .txt h2 { font-weight: 800; font-size: 31px; line-height: 1.15; letter-spacing: .2px; }
+  .txt p { font-weight: 500; font-size: 22px; line-height: 1.42; color: var(--soft); margin-top: 6px; max-width: 800px; }
+  .txt p b { color: var(--ink); font-weight: 700; }
+
+  .step.done { min-height: 0; margin-top: 4px; }
+  .step.done .num { background: var(--gold); color: var(--deep); border-color: var(--gold); }
+  .step.done .num svg { width: 38px; height: 38px; }
+  .step.done .card { flex: 1; background: var(--gold); color: var(--deep); border-radius: 14px; padding: 14px 24px 16px; margin-top: -2px; }
+  .step.done h2 { font-weight: 900; font-size: 31px; }
+  .step.done p { font-weight: 500; font-size: 22px; line-height: 1.4; color: rgba(8,39,32,.85); margin-top: 4px; }
+  .step.done p b { color: var(--deep); }
+
+  /* footer */
+  #note { position: absolute; left: 72px; right: 72px; top: 1150px; border: 2px solid rgba(227,184,102,.6);
+    border-radius: 14px; padding: 16px 24px; display: flex; gap: 20px; align-items: center; background: rgba(8,39,32,.6); }
+  #note .ic { width: 46px; height: 46px; flex: none; }
+  #note p { font-size: 20px; line-height: 1.45; color: var(--soft); font-weight: 500; }
+  #note p b { color: var(--gold); font-weight: 800; letter-spacing: 1px; }
+
+  #foot { position: absolute; left: 72px; right: 72px; bottom: 34px; display: flex; justify-content: space-between;
+    font-size: 19px; font-weight: 700; letter-spacing: 2px; color: var(--soft); }
+  #foot span:last-child { color: var(--gold); }
+</style>
+</head>
+<body>
+  <div id="bg"></div>
+  <div id="pattern"></div>
+  <img id="mark-bg" src="img/peham-logo.png" alt="">
+
+  <div id="head">
+    <img id="logo" src="img/peham-logo.png" alt="PEHAM">
+    <div id="title">
+      <div class="kick"><i></i>PANDUAN UNTUK SEMUA REN</div>
+      <h1><span class="a">LANGKAH-LANGKAH PEMBAHARUAN</span><span class="b">REN RENEWAL <em>2027</em></span></h1>
+    </div>
+  </div>
+  <div id="rule"></div>
+
+  <div id="steps">
+    <div class="step">
+      <div class="num">1</div>
+      <div class="txt"><h2>Hadiri REN Renewal Programme (RRP)</h2>
+        <p>Lengkapkan kursus RRP anjuran <b>Persatuan Perunding Hartanah Muslim Malaysia (PEHAM)</b>.</p></div>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <div class="txt"><h2>Penerimaan Sijil RRP</h2>
+        <p>Sijil RRP dikeluarkan oleh LPEPH dalam tempoh <b>30 hari bekerja</b> selepas kursus.</p></div>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <div class="txt"><h2>Notifikasi Kepada Principal</h2>
+        <p>Principal agensi menerima notifikasi daripada LPEPH. Proses pembaharuan boleh dimulakan selepas itu.</p></div>
+    </div>
+    <div class="step">
+      <div class="num">4</div>
+      <div class="txt"><h2>Sediakan Deklarasi Kebankrapan</h2>
+        <p>Serahkan kepada Principal / agensi sebagai <b>dokumen sokongan</b> bagi REN Renewal 2027.</p></div>
+    </div>
+    <div class="step">
+      <div class="num">5</div>
+      <div class="txt"><h2>Proses Pembaharuan Oleh Principal / Agensi</h2>
+        <p>Permohonan diurus melalui <b>sistem BIS</b> bersama Deklarasi Kebankrapan. Tiada tindakan lanjut daripada REN melainkan diminta oleh agensi.</p></div>
+    </div>
+    <div class="step done">
+      <div class="num"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <div class="card"><h2>6 · REN Aktif Untuk Tahun 2027</h2>
+        <p><b>Tahniah!</b> Setelah diluluskan, nombor REN anda aktif untuk 2027.</p></div>
+    </div>
+  </div>
+
+  <div id="note">
+    <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="#E3B866" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M24 5L44 41H4Z"/><path d="M24 19v10"/><circle cx="24" cy="35" r="1.2" fill="#E3B866"/></svg>
+    <p><b>PERHATIAN:</b> Pastikan anda melengkapkan kursus RRP dan menyerahkan dokumen yang diperlukan kepada pihak agensi supaya proses pembaharuan berjalan lancar.</p>
+  </div>
+
+  <div id="foot"><span>WWW.PEHAM.ORG.MY</span><span>PEHAM | REN RENEWAL 2027</span></div>
+</body>
+</html>
