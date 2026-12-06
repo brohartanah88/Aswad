@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; color: #fff; font-family: "Montserrat", sans-serif; }
+    .gold { color: #E3B866; }
+    .w { display: inline-block; }
+    .scrim-t { position: absolute; left: 0; right: 0; top: 0; height: 1150px;
+      background: linear-gradient(to bottom, rgba(6,26,22,.85) 0%, rgba(6,26,22,.68) 55%, rgba(6,26,22,0) 100%); }
+    .dim { position: absolute; inset: 0; background: rgba(6,26,22,.28); }
+    .panel { position: absolute; left: 110px; right: 110px; background: rgba(11,48,41,.88); border-radius: 28px;
+      border-top: 8px solid #E3B866; padding: 36px 40px 38px; }
+    .kick { font-weight: 800; font-size: 30px; letter-spacing: 6px; color: #E3B866; display: flex; align-items: center; gap: 16px; }
+    .kick i { display: inline-block; width: 60px; height: 5px; background: #E3B866; }
+    .disp { font-family: "League Gothic", sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+    #hk { position: absolute; left: 100px; top: 330px; width: 860px; text-shadow: 0 4px 18px rgba(4,20,17,.45); }
+    #hk-big { font-size: 210px; line-height: .86; margin-top: 22px; transform-origin: 0% 50%; }
+    #hk-big span { display: block; } #hk-big .l3 { color: #E3B866; }
+    #hk-sub { font-weight: 900; font-size: 50px; line-height: 1.12; margin-top: 34px; }
+    #hk-sub .hl { color: #0B3029; background: #E3B866; padding: 0 14px; text-shadow: none; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920" data-duration="3.2">
+    <div class="scrim-t"></div>
+    <div id="hk">
+      <div class="kick"><i></i><span>OWNER RUMAH · SHAH ALAM</span></div>
+      <div id="hk-big" class="disp"><span class="l1">RUMAH ANDA</span><span class="l2">MASIH</span><span class="l3">KOSONG?</span></div>
+      <div id="hk-sub"><span class="w">Setiap</span> <span class="w">bulan</span> <span class="w">kosong</span> <span class="w">=</span> <span class="w hl">duit hilang.</span></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const S = (q) => document.querySelectorAll('[data-composition-id="hook"] ' + q);
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(S('#hk-big'), { scale: 1.1 }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);
+      tl.fromTo(S('#hk-big .l3'), { x: -14 }, { x: 0, duration: 0.5, ease: "elastic.out(1, 0.4)" }, 0.95);
+      tl.fromTo(S('.kick'), { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, 0.2);
+      tl.fromTo(S('#hk-sub .w'), { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power2.out", stagger: 0.09 }, 1.2);
+      tl.to(S('#hk'), { y: -260, opacity: 0, duration: 0.2, ease: "power3.in" }, 3.0);
+      window.__timelines["hook"] = tl;
+    })();
+  </script>
+</template>

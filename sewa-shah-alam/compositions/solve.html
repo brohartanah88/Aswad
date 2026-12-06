@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; color: #fff; font-family: "Montserrat", sans-serif; }
+    .gold { color: #E3B866; }
+    .w { display: inline-block; }
+    .scrim-t { position: absolute; left: 0; right: 0; top: 0; height: 1150px;
+      background: linear-gradient(to bottom, rgba(6,26,22,.8) 0%, rgba(6,26,22,.55) 50%, rgba(6,26,22,0) 100%); }
+    .dim { position: absolute; inset: 0; background: rgba(6,26,22,.28); }
+    .panel { position: absolute; left: 110px; right: 110px; background: rgba(11,48,41,.88); border-radius: 28px;
+      border-top: 8px solid #E3B866; padding: 36px 40px 38px; }
+    .kick { font-weight: 800; font-size: 30px; letter-spacing: 6px; color: #E3B866; display: flex; align-items: center; gap: 16px; }
+    .kick i { display: inline-block; width: 60px; height: 5px; background: #E3B866; }
+    .disp { font-family: "League Gothic", sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+    #sv-big { position: absolute; left: 100px; top: 420px; width: 880px; text-shadow: 0 6px 24px rgba(4,20,17,.55); }
+    #sv-big .disp { font-size: 230px; line-height: .86; display: block; }
+    #sv-big .sub { font-weight: 900; font-size: 46px; margin-top: 26px; }
+    #sv { top: 320px; }
+    #sv-head { font-size: 92px; line-height: .95; }
+    #sv-sub { font-weight: 800; font-size: 28px; color: #E3B866; letter-spacing: 4px; margin-top: 6px; }
+    #sv-list { margin-top: 26px; display: flex; flex-direction: column; gap: 14px; }
+    .it { display: flex; align-items: center; gap: 22px; background: rgba(255,255,255,.08); border-radius: 14px; padding: 16px 20px; }
+    .it .ck { flex: none; width: 56px; height: 56px; border-radius: 50%; background: #E3B866; display: grid; place-items: center; }
+    .it .ck svg { width: 30px; height: 30px; }
+    .it .t { font-weight: 800; font-size: 33px; line-height: 1.15; }
+    .it .t small { display: block; font-weight: 600; font-size: 28px; color: rgba(255,255,255,.72); margin-top: 3px; }
+  </style>
+  <div id="root" data-composition-id="solve" data-width="1080" data-height="1920" data-duration="7.2">
+    <div class="scrim-t"></div>
+    <div class="dim" id="sv-dim"></div>
+    <div id="sv-big">
+      <div class="kick"><i></i><span>MULA HARI NI</span></div>
+      <span class="disp">SERAH</span><span class="disp gold">PADA SAYA.</span>
+      <div class="sub">Anda duduk rumah, saya yang kerja.</div>
+    </div>
+    <div id="sv" class="panel">
+      <div id="sv-head" class="disp">SAYA URUSKAN A–Z</div>
+      <div id="sv-sub">DARI IKLAN SAMPAI SERAH KUNCI</div>
+      <div id="sv-list">
+        <div class="it"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#0B3029" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></div>
+          <div class="t">Gambar &amp; video listing<small>Rumah nampak cantik, orang berhenti scroll</small></div></div>
+        <div class="it"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#0B3029" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></div>
+          <div class="t">Iklan di media sosial &amp; portal<small>Facebook, TikTok &amp; portal hartanah</small></div></div>
+        <div class="it"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#0B3029" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></div>
+          <div class="t">Tapis &amp; semak tenant<small>Kerja, pendapatan, latar belakang</small></div></div>
+        <div class="it"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#0B3029" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></div>
+          <div class="t">Viewing saya handle<small>Owner tak perlu datang</small></div></div>
+        <div class="it"><div class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="#0B3029" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></div>
+          <div class="t">Perjanjian sewa &amp; serah kunci<small>Deposit, stamping, inventori</small></div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const S = (q) => document.querySelectorAll('[data-composition-id="solve"] ' + q);
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(S('#sv-big .disp'), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "expo.out", stagger: 0.12, transformOrigin: "0% 50%" }, 0);
+      tl.fromTo(S('#sv-big .kick'), { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 0.2);
+      tl.fromTo(S('#sv-big .sub'), { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.3 }, 0.4);
+      tl.to(S('#sv-big'), { y: -300, opacity: 0, duration: 0.22, ease: "power3.in" }, 2.1);
+      tl.fromTo(S('#sv-dim'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.1);
+      tl.fromTo(S('#sv'), { y: 1700 }, { y: 0, duration: 0.5, ease: "expo.out" }, 2.15);
+      tl.fromTo(S('#sv-head'), { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2 }, 2.45);
+      tl.fromTo(S('#sv-sub'), { opacity: 0 }, { opacity: 1, duration: 0.2 }, 2.55);
+      S('.it').forEach((el, i) => {
+        const at = 2.75 + i * 0.4;
+        tl.fromTo(el, { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, at);
+        tl.fromTo(el.querySelector('.ck'), { scale: 0 }, { scale: 1, duration: 0.4, ease: "back.out(2.4)" }, at + 0.06);
+      });
+      tl.to(S('#sv'), { x: 1100, duration: 0.2, ease: "power3.in" }, 7.0);
+      window.__timelines["solve"] = tl;
+    })();
+  </script>
+</template>

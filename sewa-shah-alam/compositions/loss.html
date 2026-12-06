@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; color: #fff; font-family: "Montserrat", sans-serif; }
+    .gold { color: #E3B866; }
+    .w { display: inline-block; }
+    .scrim-t { position: absolute; left: 0; right: 0; top: 0; height: 1150px;
+      background: linear-gradient(to bottom, rgba(6,26,22,.8) 0%, rgba(6,26,22,.55) 50%, rgba(6,26,22,0) 100%); }
+    .dim { position: absolute; inset: 0; background: rgba(6,26,22,.28); }
+    .panel { position: absolute; left: 110px; right: 110px; background: rgba(11,48,41,.88); border-radius: 28px;
+      border-top: 8px solid #E3B866; padding: 36px 40px 38px; }
+    .kick { font-weight: 800; font-size: 30px; letter-spacing: 6px; color: #E3B866; display: flex; align-items: center; gap: 16px; }
+    .kick i { display: inline-block; width: 60px; height: 5px; background: #E3B866; }
+    .disp { font-family: "League Gothic", sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+    #ls { top: 380px; text-align: left; }
+    #ls-q { font-size: 96px; line-height: .95; }
+    #ls-q .gold { color: #E3B866; }
+    #ls-eq { font-weight: 800; font-size: 34px; margin-top: 18px; color: rgba(255,255,255,.88); }
+    #ls-num { font-size: 250px; line-height: .9; color: #E3B866; margin-top: 18px; transform-origin: 0% 60%; }
+    #ls-num .rm { font-size: 130px; margin-right: 10px; }
+    #ls-lab { font-weight: 900; font-size: 44px; line-height: 1.1; }
+    #ls-note { font-weight: 600; font-size: 28px; color: rgba(255,255,255,.7); margin-top: 22px; }
+  </style>
+  <div id="root" data-composition-id="loss" data-width="1080" data-height="1920" data-duration="3.8">
+    <div class="dim"></div>
+    <div id="ls" class="panel">
+      <div id="ls-q" class="disp">KOSONG <span class="gold">3 BULAN</span>?</div>
+      <div id="ls-eq">RM1,500 sebulan × 3 bulan</div>
+      <div id="ls-num" class="disp"><span class="rm">-RM</span><span class="cnt">4,500</span></div>
+      <div id="ls-lab">duit sewa yang terbang.</div>
+      <div id="ls-note">*Contoh pengiraan sahaja.</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const S = (q) => document.querySelectorAll('[data-composition-id="loss"] ' + q);
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(S('.dim'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0);
+      tl.fromTo(S('#ls'), { y: 1400 }, { y: 0, duration: 0.5, ease: "expo.out" }, 0.05);
+      tl.fromTo(S('#ls-q'), { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25 }, 0.3);
+      tl.fromTo(S('#ls-eq'), { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 0.75);
+      tl.fromTo(S('#ls-num'), { opacity: 0, scale: 1.35 }, { opacity: 1, scale: 1, duration: 0.4, ease: "expo.out" }, 1.38);
+      const c = S('#ls-num .cnt')[0]; const o = { v: 0 };
+      tl.to(o, { v: 4500, duration: 0.6, ease: "power3.out", onUpdate: () => { c.textContent = Math.round(o.v).toLocaleString("en-US"); } }, 1.38);
+      tl.fromTo(S('#ls-lab'), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 1.9);
+      tl.fromTo(S('#ls-note'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.15);
+      tl.to(S('#ls'), { x: -1100, duration: 0.2, ease: "power3.in" }, 3.6);
+      window.__timelines["loss"] = tl;
+    })();
+  </script>
+</template>
