@@ -37,3 +37,6 @@
 - SFX diperlahankan ~50% bawah VO; tick senarai kawasan dibuang.
 - Diukur pada MP4 akhir: -15.5 LUFS, peak -1.1 dBFS; jeda 4.04 s & 35.13 s jatuh tepat pada potongan scene.
 - Renders: renders/Sewa-Shah-Alam-FBAds-VO-9x16.mp4, renders/Sewa-Shah-Alam-FBAds-VO-4x5.mp4
+
+## Revisi 4 (logo)
+- Logo kecil: tanpa latar, kanan bawah (right 110 px, top 1210 px), lebar 118 px, drop-shadow navy supaya terbaca atas footage cerah.

@@ -14,9 +14,8 @@
       .cam video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
       .scene { z-index: 10; }
       #cam-cta { z-index: 20; }
-      #bug { position: absolute; inset: auto; left: 100px; top: 1180px; z-index: 15; background: rgba(15,33,71,.82);
-        border-radius: 16px; padding: 14px 18px; width: auto; height: auto; }
-      #bug img { display: block; width: 150px; height: auto; }
+      #bug { position: absolute; inset: auto; right: 110px; top: 1210px; z-index: 15; width: auto; height: auto; }
+      #bug img { display: block; width: 118px; height: auto; filter: drop-shadow(0 2px 6px rgba(4,10,26,.75)) drop-shadow(0 0 2px rgba(4,10,26,.6)); }
     </style>
   </head>
   <body>
@@ -88,7 +87,7 @@
         { clipPath: "inset(300px 120px 1290px 600px round 24px)", duration: 0.7, ease: "power3.inOut" }, 32.6);
       tl.fromTo("#cam-cta-in", { y: 0, x: 0, scale: 1.05 }, { y: -500, x: 120, scale: 1.0, duration: 0.7, ease: "power3.inOut" }, 32.6);
       // logo bug: in after the hook lands, out before the CTA
-      tl.fromTo("#bug", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, 0.6);
+      tl.fromTo("#bug", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, 0.6);
       tl.to("#bug", { opacity: 0, duration: 0.2 }, 32.4);
       window.__timelines["main"] = tl;
     </script>
