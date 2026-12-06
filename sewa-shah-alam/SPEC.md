@@ -4,7 +4,8 @@ GOAL:    Owner rumah/kondo sekitar Shah Alam berhenti scroll, rasa "rugi rumah k
          nampak Khairul Aswad uruskan sewa A–Z, dan WhatsApp 012-402 3764.
 OUTPUT:  HyperFrames 1080 x 1920 (9:16), 30 fps, 30.0 s. Versi 4:5 (1080x1350) = crop tengah.
 SAFE:    Semua teks dalam band y 300–1320, x 80–960 → selamat untuk Reels/Stories UI
-         DAN crop 4:5 feed (y 285–1635).
+         DAN crop 4:5 feed (y 230–1580).
+LOOK:    Navy & Gold — navy #0F2147, panel navy 88%, emas #E3B866, butang WhatsApp hijau #128C4A.
 AUDIO:   SFX sahaja (tiada muzik dalam projek). Footage di-mute.
 
 ## SHOTS
