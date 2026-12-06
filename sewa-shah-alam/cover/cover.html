@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8" />
+<title>Sewa Shah Alam — FB Ads Cover</title>
+<style>
+  @font-face { font-family: "League Gothic"; src: url("fonts/league-gothic.woff2") format("woff2"); }
+  @font-face { font-family: "Montserrat"; src: url("fonts/montserrat.woff2") format("woff2"); font-weight: 100 900; }
+  :root { --navy: #0F2147; --gold: #E3B866; --H: 1350px; --off: 0px; }
+  html.tall { --H: 1920px; --off: 285px; }   /* 9:16: same 4:5 layout, centred in the safe band */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: var(--H); overflow: hidden; background: var(--navy); }
+  body { position: relative; font-family: "Montserrat", sans-serif; color: #fff; }
+
+  #bg { position: absolute; inset: 0; background: url("img/living.jpg") center 60% / cover no-repeat; }
+  #shade-t { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--off) + 760px);
+    background: linear-gradient(to bottom, rgba(7,16,36,.88) 0%, rgba(7,16,36,.6) 60%, rgba(7,16,36,0) 100%); }
+  #shade-b { position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--off) + 600px);
+    background: linear-gradient(to top, rgba(9,21,47,.97) 0%, rgba(9,21,47,.85) 45%, rgba(9,21,47,0) 100%); }
+
+  #c { position: absolute; left: 0; top: var(--off); width: 1080px; height: 1350px; }
+  #head { position: absolute; left: 90px; top: 70px; width: 900px; text-shadow: 0 4px 22px rgba(4,10,26,.55); }
+  #kicker { display: flex; align-items: center; gap: 16px; font-weight: 800; font-size: 34px; letter-spacing: 7px; color: var(--gold); }
+  #kicker i { width: 60px; height: 5px; background: var(--gold); }
+  #big { font-family: "League Gothic", sans-serif; line-height: .86; margin-top: 16px; letter-spacing: 2px; text-transform: uppercase; }
+  #big .a { display: block; font-size: 200px; }
+  #big .b { display: block; font-size: 250px; color: var(--gold); }
+
+  #loss { position: absolute; right: 90px; top: 330px; transform: rotate(-6deg); background: #D9634C; color: #fff;
+    border-radius: 14px; padding: 12px 22px 14px; text-align: center; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+  #loss .n { font-family: "League Gothic", sans-serif; font-size: 92px; line-height: .95; letter-spacing: 2px; }
+  #loss .s { font-weight: 800; font-size: 24px; letter-spacing: 1px; }
+
+  #offer { position: absolute; left: 90px; right: 90px; top: 790px; }
+  #offer .t { font-weight: 900; font-size: 52px; line-height: 1.12; text-shadow: 0 3px 16px rgba(4,10,26,.8); }
+  #offer .t span { text-shadow: none; }
+  #offer .t span { background: var(--gold); color: var(--navy); padding: 0 14px; }
+  #ticks { display: flex; gap: 14px; margin-top: 24px; flex-wrap: wrap; }
+  .tk { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 30px; background: rgba(15,33,71,.92);
+    border: 2px solid rgba(227,184,102,.85); border-radius: 999px; padding: 10px 22px 10px 12px; }
+  .tk b { width: 40px; height: 40px; border-radius: 50%; background: var(--gold); display: grid; place-items: center; }
+  .tk svg { width: 24px; height: 24px; }
+
+  #foot { position: absolute; left: 90px; right: 90px; top: 1130px; display: flex; align-items: center; gap: 30px; }
+  #foot img { width: 190px; height: auto; flex: none; }
+  #wa { flex: 1; display: flex; align-items: center; gap: 18px; background: #128C4A; border-radius: 18px; padding: 14px 24px; }
+  #wa svg { width: 60px; height: 60px; flex: none; }
+  #wa .l { font-weight: 800; font-size: 24px; letter-spacing: 3px; opacity: .92; }
+  #wa .n { font-family: "League Gothic", sans-serif; font-size: 74px; line-height: 1; letter-spacing: 2px; }
+</style>
+<script>if (location.search.includes('tall')) document.documentElement.classList.add('tall');</script>
+</head>
+<body>
+  <div id="bg"></div><div id="shade-t"></div><div id="shade-b"></div>
+  <div id="c">
+    <div id="head">
+      <div id="kicker"><i></i>OWNER RUMAH · SHAH ALAM</div>
+      <div id="big"><span class="a">RUMAH ANDA</span><span class="a">MASIH</span><span class="b">KOSONG?</span></div>
+    </div>
+    <div id="loss"><div class="n">-RM4,500</div><div class="s">KALAU KOSONG 3 BULAN</div></div>
+    <div id="offer">
+      <div class="t">Serah pada saya —<br><span>saya uruskan sewa A–Z</span></div>
+      <div id="ticks">
+        <div class="tk"><b><svg viewBox="0 0 24 24" fill="none" stroke="#0F2147" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></b>Iklan</div>
+        <div class="tk"><b><svg viewBox="0 0 24 24" fill="none" stroke="#0F2147" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></b>Tapis tenant</div>
+        <div class="tk"><b><svg viewBox="0 0 24 24" fill="none" stroke="#0F2147" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></b>Viewing</div>
+        <div class="tk"><b><svg viewBox="0 0 24 24" fill="none" stroke="#0F2147" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg></b>Serah kunci</div>
+      </div>
+    </div>
+    <div id="foot">
+      <img src="img/logo.png" alt="Bro Hartanah">
+      <div id="wa"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.6-1-.9-1.7-2-1.900-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 2.9.9 4 .8.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg>
+        <div><div class="l">WHATSAPP KHAIRUL</div><div class="n">012-402 3764</div></div></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -40,3 +40,7 @@
 
 ## Revisi 4 (logo)
 - Logo kecil: tanpa latar, kanan bawah (right 110 px, top 1210 px), lebar 118 px, drop-shadow navy supaya terbaca atas footage cerah.
+
+## Cover & caption
+- cover/cover.html → cover/Sewa-Shah-Alam-Cover-4x5.(png|jpg), cover/Sewa-Shah-Alam-Cover-9x16.(png|jpg) (Playwright screenshot, ?tall = 9:16).
+- CAPTION.md: 2 versi primary text + headline + description + mesej WhatsApp.
