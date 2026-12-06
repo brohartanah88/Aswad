@@ -24,13 +24,12 @@
     .it .t { font-weight: 800; font-size: 33px; line-height: 1.15; }
     .it .t small { display: block; font-weight: 600; font-size: 28px; color: rgba(255,255,255,.72); margin-top: 3px; }
   </style>
-  <div id="root" data-composition-id="solve" data-width="1080" data-height="1920" data-duration="7.2">
+  <div id="root" data-composition-id="solve" data-width="1080" data-height="1920" data-duration="10.7">
     <div class="scrim-t"></div>
     <div class="dim" id="sv-dim"></div>
     <div id="sv-big">
       <div class="kick"><i></i><span>MULA HARI NI</span></div>
       <span class="disp">SERAH</span><span class="disp gold">PADA SAYA.</span>
-      <div class="sub">Anda duduk rumah, saya yang kerja.</div>
     </div>
     <div id="sv" class="panel">
       <div id="sv-head" class="disp">SAYA URUSKAN A–Z</div>
@@ -55,18 +54,17 @@
       const tl = gsap.timeline({ paused: true });
       tl.fromTo(S('#sv-big .disp'), { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "expo.out", stagger: 0.12, transformOrigin: "0% 50%" }, 0);
       tl.fromTo(S('#sv-big .kick'), { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 0.2);
-      tl.fromTo(S('#sv-big .sub'), { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.3 }, 0.4);
-      tl.to(S('#sv-big'), { y: -300, opacity: 0, duration: 0.22, ease: "power3.in" }, 2.1);
-      tl.fromTo(S('#sv-dim'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.1);
-      tl.fromTo(S('#sv'), { y: 1700 }, { y: 0, duration: 0.5, ease: "expo.out" }, 2.15);
-      tl.fromTo(S('#sv-head'), { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2 }, 2.45);
-      tl.fromTo(S('#sv-sub'), { opacity: 0 }, { opacity: 1, duration: 0.2 }, 2.55);
+      tl.to(S('#sv-big'), { y: -300, opacity: 0, duration: 0.22, ease: "power3.in" }, 1.5);
+      tl.fromTo(S('#sv-dim'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.5);
+      tl.fromTo(S('#sv'), { y: 1700 }, { y: 0, duration: 0.5, ease: "expo.out" }, 1.55);
+      tl.fromTo(S('#sv-head'), { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2 }, 1.85);
+      tl.fromTo(S('#sv-sub'), { opacity: 0 }, { opacity: 1, duration: 0.2 }, 1.95);
       S('.it').forEach((el, i) => {
-        const at = 2.75 + i * 0.4;
+        const at = [3.9, 4.3, 5.15, 6.3, 7.4][i];
         tl.fromTo(el, { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, at);
         tl.fromTo(el.querySelector('.ck'), { scale: 0 }, { scale: 1, duration: 0.4, ease: "back.out(2.4)" }, at + 0.06);
       });
-      tl.to(S('#sv'), { x: 1100, duration: 0.2, ease: "power3.in" }, 7.0);
+      tl.to(S('#sv'), { x: 1100, duration: 0.2, ease: "power3.in" }, 10.5);
       window.__timelines["solve"] = tl;
     })();
   </script>

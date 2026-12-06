@@ -24,7 +24,7 @@
     #ar-types .v { font-family: "League Gothic", sans-serif; font-size: 70px; line-height: 1.05; letter-spacing: 2px; margin-top: 6px; }
     #ar-foot { font-weight: 700; font-size: 30px; margin-top: 14px; color: rgba(255,255,255,.9); }
   </style>
-  <div id="root" data-composition-id="area" data-width="1080" data-height="1920" data-duration="4.6">
+  <div id="root" data-composition-id="area" data-width="1080" data-height="1920" data-duration="6.1">
     <div class="dim"></div>
     <div id="ar" class="panel">
       <div id="ar-top">
@@ -53,10 +53,10 @@
       tl.fromTo(S('#ar-pin'), { y: -80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "bounce.out" }, 0.3);
       tl.fromTo(S('#ar-head'), { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.45, ease: "expo.out" }, 0.35);
       tl.fromTo(S('#ar-sub'), { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.6);
-      tl.fromTo(S('.chip'), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.1 }, 0.7);
-      tl.fromTo(S('#ar-types'), { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 1.75);
-      tl.fromTo(S('#ar-foot'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 2.2);
-      tl.to(S('#ar'), { y: -1400, duration: 0.22, ease: "power3.in" }, 4.38);
+      tl.fromTo(S('.chip'), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.12 }, 2.4);
+      tl.fromTo(S('#ar-types'), { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 0.55);
+      tl.fromTo(S('#ar-foot'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 3.8);
+      tl.to(S('#ar'), { y: -1400, duration: 0.22, ease: "power3.in" }, 5.88);
       window.__timelines["area"] = tl;
     })();
   </script>

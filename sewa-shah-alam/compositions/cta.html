@@ -26,7 +26,7 @@
     #cta-phone .no { font-family: "League Gothic", sans-serif; font-size: 82px; line-height: 1; letter-spacing: 3px; }
     #cta-foot { font-weight: 800; font-size: 29px; margin-top: 22px; border-left: 8px solid #E3B866; padding-left: 22px; }
   </style>
-  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920" data-duration="6.4">
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920" data-duration="10.4">
     <div id="cta-ground"></div>
     <img id="cta-logo" src="assets/brand/bro-hartanah-white.png" alt="Bro Hartanah">
     <div id="cta-block">
@@ -44,14 +44,14 @@
       const tl = gsap.timeline({ paused: true });
       tl.fromTo(S('#cta-ground'), { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.inOut" }, 0.05);
       tl.fromTo(S('#cta-logo'), { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.8)", transformOrigin: "0% 50%" }, 0.45);
-      tl.fromTo(S('#cta-q'), { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.55);
-      tl.fromTo(S('#cta-label'), { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, 1.0);
-      tl.fromTo(S('#cta-name'), { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "expo.out" }, 1.15);
-      tl.fromTo(S('#cta-ren'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 1.45);
-      tl.fromTo(S('#cta-phone'), { scaleX: 0.2, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.45, ease: "expo.out" }, 1.95);
-      tl.fromTo(S('#cta-phone .ic'), { rotation: -25 }, { rotation: 0, duration: 0.6, ease: "elastic.out(1, 0.45)" }, 2.1);
-      tl.fromTo(S('#cta-foot'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 2.7);
-      tl.to(S('#cta-phone'), { scale: 1.04, duration: 0.35, ease: "power1.inOut", yoyo: true, repeat: 3 }, 3.6);
+      tl.fromTo(S('#cta-q'), { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.9);
+      tl.fromTo(S('#cta-label'), { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, 3.0);
+      tl.fromTo(S('#cta-name'), { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "expo.out" }, 0.45);
+      tl.fromTo(S('#cta-ren'), { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.8);
+      tl.fromTo(S('#cta-phone'), { scaleX: 0.2, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.45, ease: "expo.out" }, 4.5);
+      tl.fromTo(S('#cta-phone .ic'), { rotation: -25 }, { rotation: 0, duration: 0.6, ease: "elastic.out(1, 0.45)" }, 4.65);
+      tl.fromTo(S('#cta-foot'), { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 6.0);
+      tl.to(S('#cta-phone'), { scale: 1.04, duration: 0.35, ease: "power1.inOut", yoyo: true, repeat: 5 }, 7.0);
       window.__timelines["cta"] = tl;
     })();
   </script>

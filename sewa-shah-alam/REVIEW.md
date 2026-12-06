@@ -25,3 +25,15 @@
 - Logo Bro Hartanah: assets/brand/bro-hartanah-white.png (dari JPG asal, latar dibuang, huruf putih, pintu emas).
   Bug kecil kiri bawah (y 1180) 0.6–23.6 s; logo besar di CTA sebelah kad gambar.
 - Amaran baru dikekalkan: nested_structure_needs_subcomposition (#bug) — hanya paparan Studio.
+
+## Revisi 3 (VO Khairul)
+- VO asal: assets/vo/vo-original.m4a (42.9 s). Dipakai: assets/vo/vo.m4a (highpass 80 Hz + loudnorm -16 LUFS),
+  mula pada media 0.74 s → suara bermula 0.30 s dalam video.
+- Tiada transkrip ASR (model Whisper tak boleh dimuat turun di sini). Scene dipadankan dengan skrip guna jeda
+  (silencedetect -30 dB): Kosong 3 bulan 4.77 · Penat layan 8.69 · Serah pada saya 15.98 · Saya uruskan 17.46 ·
+  Kondo 26.77 · Saya Khairul 33.03 · WhatsApp 35.64 · nombor 37.19.
+- Video kini 43.0 s: hook 0–4.6 · loss 4.6–8.5 · pain 8.5–15.8 · solve 15.8–26.5 · area 26.5–32.6 · CTA 32.6–43.0.
+  Footage diperlahankan (0.4–0.7x) untuk tampung scene lebih panjang. Baris "Anda duduk rumah…" dibuang (VO dah sebut).
+- SFX diperlahankan ~50% bawah VO; tick senarai kawasan dibuang.
+- Diukur pada MP4 akhir: -15.5 LUFS, peak -1.1 dBFS; jeda 4.04 s & 35.13 s jatuh tepat pada potongan scene.
+- Renders: renders/Sewa-Shah-Alam-FBAds-VO-9x16.mp4, renders/Sewa-Shah-Alam-FBAds-VO-4x5.mp4
