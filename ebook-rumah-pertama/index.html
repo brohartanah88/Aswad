@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>First Home Buyer — Malaysia Edition</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<g id="sprite" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"></g>
+</defs>
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.8a3.3 3.3 0 010 6.4M18 14.8c2 .7 3.2 2.4 3.6 5.2"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h15a3 3 0 013 3v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M3 7l12-3v3"/><circle cx="16.5" cy="14" r="1.3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+<symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11v7M12 6.5v.3"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0012 3z"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-bank" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5M4 9h16M5.5 9v9M9.8 9v9M14.2 9v9M18.5 9v9M3 20h18"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M11 21v-3h2v3"/></symbol>
+<symbol id="i-crane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h2v17M7 4h13l-3 3M2 21h9"/><path d="M5 4l3-2"/><path d="M16.5 7v4"/><rect x="14.5" y="11" width="4" height="3.2"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17v-4l2.2-5.2A2 2 0 018 6.5h8a2 2 0 011.8 1.3L20 13v4z"/><path d="M4 13h16"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="15" rx="2"/><path d="M5 11h14M8 18v3M16 18v3"/><circle cx="8.5" cy="14.5" r=".7"/><circle cx="15.5" cy="14.5" r=".7"/></symbol>
+<symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></symbol>
+<symbol id="i-hosp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></symbol>
+<symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0"/><path d="M2 15c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0"/></symbol>
+<symbol id="i-cone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 4h5L19 20H5z"/><path d="M7.7 10h8.6M6.3 15h11.4M3 20h18"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3.5a5 5 0 00-4.6 6.9L3 17.8 6.2 21l7.4-7.4A5 5 0 0020.5 9l-3 3-3-.6-.6-3 3-3a5 5 0 00-1.9-1.9z"/></symbol>
+<symbol id="i-sofa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11V8a2 2 0 012-2h12a2 2 0 012 2v3"/><path d="M2 12a2 2 0 014 0v2h12v-2a2 2 0 014 0v6H2z"/><path d="M5 18v2M19 18v2"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6a2 2 0 012-2h4l2 2h8a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></symbol>
+<symbol id="i-id" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.5 16.5c.6-1.6 1.9-2.4 3.5-2.4s2.9.8 3.5 2.4M14.5 10h4M14.5 13.5h4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-piggy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11a7 6 0 017-5h1a7 6 0 017 6c0 2-1 3.6-2.5 4.6V20h-3v-2h-4v2h-3v-3.2A6 6 0 015 13H3v-3h2z"/><path d="M10 6.3A3 3 0 0115 5"/><circle cx="15.5" cy="10" r=".5"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M10 9a2 2 0 113 1.7c-.6.3-1 .8-1 1.3M12 14v.1"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 6.3L20.5 12l-6.3 2.7L12 21l-2.2-6.3L3.5 12l6.3-2.7z"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+<symbol id="i-percent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></symbol>
+<symbol id="i-inf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9a3 3 0 100 6c2.5 0 7.5-6 10-6a3 3 0 110 6c-2.5 0-7.5-6-10-6z"/></symbol>
+<symbol id="i-hour" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12"/><path d="M7 3c0 4.5 5 6 5 9s-5 4.5-5 9M17 3c0 4.5-5 6-5 9s5 4.5 5 9"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3-3M20 16H6l3 3"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 012-2h13v15H6a2 2 0 00-2 2z"/><path d="M4 20a2 2 0 002 1h13v-3"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-4.6-8-10.2A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.8C20 15.4 12 20 12 20z"/></symbol>
+</svg>
+
+<!-- ============ COVER ============ -->
+<section class="page cover">
+  <div class="cv-top">
+    <span class="cv-flag">MALAYSIA EDITION</span>
+    <span class="cv-ed">Edisi Semakan · Disember 2026</span>
+  </div>
+  <h1 class="cv-title">First Home<br><em>Buyer</em></h1>
+  <p class="cv-sub">Panduan Lengkap &amp; Checklist<br>Membeli Rumah Pertama</p>
+  <p class="cv-desc">Daripada persediaan kewangan hingga menerima kunci</p>
+
+  <svg class="cv-art" viewBox="0 0 420 360" aria-hidden="true">
+    <circle cx="230" cy="175" r="165" fill="#0F4D57"/>
+    <circle cx="230" cy="175" r="120" fill="#13596A" opacity=".55"/>
+    <ellipse cx="215" cy="322" rx="190" ry="13" fill="#072C33"/>
+    <!-- tree -->
+    <rect x="58" y="236" width="10" height="84" rx="3" fill="#7A5A41"/>
+    <circle cx="63" cy="214" r="40" fill="#00939E"/>
+    <circle cx="44" cy="243" r="24" fill="#0A7C86"/>
+    <circle cx="84" cy="240" r="20" fill="#1AA6AE"/>
+    <!-- house -->
+    <rect x="112" y="172" width="212" height="148" fill="#FFF8EF"/>
+    <rect x="112" y="172" width="212" height="12" fill="#F1E5D4"/>
+    <rect x="270" y="86" width="26" height="56" fill="#B9461F"/>
+    <path d="M92 182 L218 72 L344 182 Z" fill="#E8623A"/>
+    <path d="M92 182 L218 72 L344 182 L332 190 L218 91 L104 190 Z" fill="#C94E29"/>
+    <circle cx="218" cy="138" r="17" fill="#F4B740"/>
+    <path d="M218 121v34M201 138h34" stroke="#FFF8EF" stroke-width="3.5"/>
+    <rect x="132" y="212" width="46" height="42" rx="5" fill="#F4B740"/>
+    <path d="M155 212v42M132 233h46" stroke="#FFF8EF" stroke-width="3.5"/>
+    <rect x="258" y="212" width="46" height="42" rx="5" fill="#F4B740"/>
+    <path d="M281 212v42M258 233h46" stroke="#FFF8EF" stroke-width="3.5"/>
+    <path d="M192 320V254a26 26 0 0152 0v66z" fill="#0B3D45"/>
+    <circle cx="233" cy="288" r="3.8" fill="#F4B740"/>
+    <rect x="180" y="316" width="76" height="7" rx="2" fill="#D6E2E3"/>
+    <!-- key -->
+    <g transform="translate(352 54) rotate(38)">
+      <circle r="24" fill="none" stroke="#F4B740" stroke-width="11"/>
+      <rect x="-5.5" y="22" width="11" height="74" rx="2" fill="#F4B740"/>
+      <rect x="5" y="72" width="17" height="9" rx="2" fill="#F4B740"/>
+      <rect x="5" y="86" width="12" height="9" rx="2" fill="#F4B740"/>
+    </g>
+    <g fill="#F4B740">
+      <path d="M78 96l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+      <path d="M390 210l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" opacity=".8"/>
+      <circle cx="130" cy="60" r="4" opacity=".6"/>
+    </g>
+  </svg>
+
+  <div class="cv-badges">
+    <div><b>10</b><span>Bab panduan<br>langkah demi langkah</span></div>
+    <div><b>5</b><span>Bonus checklist<br>&amp; lembaran kerja</span></div>
+    <div><b>20+</b><span>Infografik<br>mudah faham</span></div>
+  </div>
+  <div class="cv-foot">Fokus: Rumah <b>Subsale</b> &amp; Rumah Dalam Pembinaan (<b>Undercon</b>)</div>
+</section>
+
+<!-- ============ COPYRIGHT + HOW TO USE ============ -->
+<section class="page" data-run="First Home Buyer · Malaysia Edition">
+  <div class="label" style="color:var(--coral)">Sebelum anda mula</div>
+  <h2 style="font-size:22pt;margin-top:1mm">Hak cipta, penggunaan<br>dan penafian</h2>
+  <p class="small">Hak cipta © 2026. Hak cipta terpelihara. Kandungan panduan ini disediakan untuk kegunaan pendidikan peribadi pembeli rumah. Pembelian salinan tidak memberikan hak untuk menyalin, mengedar, menjual semula atau menerbitkan semula kandungan tanpa kebenaran bertulis penerbit.</p>
+  <div class="grid g2 mt" style="gap:4mm">
+    <div class="note warn sm" style="margin:0"><span class="ni"><svg><use href="#i-warn"/></svg></span><b>Bukan nasihat profesional</b>Panduan ini memberikan maklumat umum tentang pembelian rumah subsale dan undercon di Malaysia. Ia bukan nasihat kewangan, undang-undang, cukai, penilaian atau pembiayaan. Dapatkan nasihat peguam, institusi kewangan, penilai berdaftar, pemaju dan pihak berkuasa berkaitan sebelum menandatangani dokumen atau membuat bayaran.</div>
+    <div class="note info sm" style="margin:0"><span class="ni"><svg><use href="#i-pin"/></svg></span><b>Fokus Semenanjung Malaysia</b>Undang-undang tanah, prosedur pindah milik, fi, cukai, insentif dan amalan boleh berbeza mengikut negeri, jenis hartanah, status hak milik dan tarikh transaksi. Sabah dan Sarawak mempunyai undang-undang tanah dan prosedur tersendiri.</div>
+  </div>
+
+  <div class="hr" style="margin:6mm 0 5mm"></div>
+  <div class="label" style="color:var(--coral)">Infografik</div>
+  <h2 style="margin-top:1mm">Cara menggunakan buku ini</h2>
+  <p class="small" style="margin-bottom:5mm">Ikut laluan di bawah. Semua pembeli bermula di tempat yang sama, kemudian pilih jalan mengikut jenis rumah, dan bertemu semula di bahagian kos, dokumen dan serahan kunci.</p>
+
+  <div class="path">
+    <div class="pstep s1"><div class="pn">1</div><div><span class="pill t">Bab 1 – 4</span><h4>Asas untuk semua pembeli</h4><p class="tiny">Baca sebelum mula mencari rumah: persediaan, kewangan, jenis hartanah dan cara memeriksa rumah.</p></div></div>
+    <div class="pfork">
+      <div class="pstep s2"><div class="pn c">2A</div><div><span class="pill c">Bab 5</span><h4>Beli rumah subsale</h4><p class="tiny">Daripada pemilik sedia ada.</p></div></div>
+      <div class="por">atau</div>
+      <div class="pstep s2"><div class="pn c">2B</div><div><span class="pill c">Bab 6</span><h4>Beli rumah undercon</h4><p class="tiny">Daripada pemaju, projek belum siap.</p></div></div>
+    </div>
+    <div class="pstep s3"><div class="pn">3</div><div><span class="pill t">Bab 7 – 8</span><h4>Fahami kos dan dokumen</h4><p class="tiny">Bajet sebenar, duti setem, peguam dan urusan pindah milik.</p></div></div>
+    <div class="pstep s4"><div class="pn a">4</div><div><span class="pill a">Bab 9 – 10 + Bonus</span><h4>Kunci, defect &amp; pelan tindakan</h4><p class="tiny">Cetak checklist atau tandakan salinan digital.</p></div></div>
+  </div>
+
+  <div class="note tip mt"><span class="ni"><svg><use href="#i-bulb"/></svg></span><b>Peringatan penting</b>Jangan anggap contoh angka dalam buku ini sebagai sebut harga. Minta pengiraan bertulis daripada pihak berkaitan.</div>
+</section>
+
+<!-- ============ TOC ============ -->
+<section class="page" data-run="First Home Buyer · Malaysia Edition">
+  <div class="label" style="color:var(--coral)">Isi buku</div>
+  <h2 style="font-size:26pt;margin:1mm 0 6mm">Kandungan</h2>
+  <div class="toc">
+    <a data-ref="peta"><span class="tn s">★</span><span class="tt">Peta perjalanan rumah pertama<small>Infografik ringkasan keseluruhan proses</small></span><span class="tp"></span></a>
+    <a data-ref="b1"><span class="tn">01</span><span class="tt">Persediaan sebelum membeli rumah<small>Tujuan, keperluan vs kehendak, bajet, dana kecemasan</small></span><span class="tp"></span></a>
+    <a data-ref="b2"><span class="tn">02</span><span class="tt">Kewangan, kemampuan dan pinjaman<small>Aliran tunai, DSR, CCRIS, jenis pembiayaan</small></span><span class="tp"></span></a>
+    <a data-ref="b3"><span class="tn">03</span><span class="tt">Kenali jenis hartanah dan hak milik<small>Subsale vs undercon, freehold vs leasehold, strata</small></span><span class="tp"></span></a>
+    <a data-ref="b4"><span class="tn">04</span><span class="tt">Mencari, memilih dan memeriksa rumah<small>Lokasi, viewing, rumah contoh, perbandingan</small></span><span class="tp"></span></a>
+    <a data-ref="b5"><span class="tn">05</span><span class="tt">Proses membeli rumah subsale<small>10 langkah, deposit selamat, penilaian bank</small></span><span class="tp"></span></a>
+    <a data-ref="b6"><span class="tn">06</span><span class="tt">Proses membeli rumah undercon<small>Semak pemaju, SPA, bayaran progresif, VP &amp; DLP</small></span><span class="tp"></span></a>
+    <a data-ref="b7"><span class="tn">07</span><span class="tt">Kos pembelian dan bajet sebenar<small>Kos tersembunyi, deposit, duti setem 2026</small></span><span class="tp"></span></a>
+    <a data-ref="b8"><span class="tn">08</span><span class="tt">Dokumen, peguam dan urusan pindah milik<small>Dokumen pembeli, peranan peguam, soalan penting</small></span><span class="tp"></span></a>
+    <a data-ref="b9"><span class="tn">09</span><span class="tt">Serahan kunci, defect dan selepas pembelian<small>Subsale vs undercon, cara merekod defect</small></span><span class="tp"></span></a>
+    <a data-ref="b10"><span class="tn">10</span><span class="tt">Kesilapan lazim dan pelan tindakan<small>10 kesilapan, pelan 30 hari, 5 soalan akhir</small></span><span class="tp"></span></a>
+    <a data-ref="bonus" class="bon"><span class="tn s">+</span><span class="tt">Bonus — Checklist boleh guna &amp; lembaran kerja<small>5 borang sedia cetak</small></span><span class="tp"></span></a>
+    <a data-ref="ref"><span class="tn s">§</span><span class="tt">Penutup, rujukan rasmi &amp; nota kemas kini</span><span class="tp"></span></a>
+  </div>
+</section>
+
+<!-- ============ JOURNEY MAP ============ -->
+<section class="page" id="peta" data-run="Peta perjalanan">
+  <div class="label" style="color:var(--coral)">Infografik utama</div>
+  <h2 style="font-size:24pt;margin:1mm 0 1.5mm">Peta perjalanan rumah pertama</h2>
+  <p class="small" style="max-width:150mm">Lapan hentian daripada hari pertama merancang hingga menerima kunci. Gunakan peta ini untuk tahu di mana anda sekarang dan bab mana perlu dirujuk.</p>
+
+  <div class="road">
+    <div class="lane"></div>
+    <div class="ms l"><div class="mc"><span class="pill t">Bab 1</span><h3>Persediaan diri</h3><p class="tiny">Tujuan pembelian, keperluan vs kehendak, had bajet dan dana kecemasan.</p></div><div class="mdot"><svg><use href="#i-flag"/></svg><i>1</i></div><div></div></div>
+    <div class="ms r"><div></div><div class="mdot"><svg><use href="#i-wallet"/></svg><i>2</i></div><div class="mc"><span class="pill t">Bab 2</span><h3>Semak kewangan</h3><p class="tiny">Aliran tunai, DSR, laporan CCRIS dan semakan awal pembiayaan.</p></div></div>
+    <div class="ms l"><div class="mc"><span class="pill t">Bab 3</span><h3>Kenali hartanah</h3><p class="tiny">Subsale atau undercon, freehold atau leasehold, individu atau strata.</p></div><div class="mdot"><svg><use href="#i-layers"/></svg><i>3</i></div><div></div></div>
+    <div class="ms r"><div></div><div class="mdot"><svg><use href="#i-search"/></svg><i>4</i></div><div class="mc"><span class="pill t">Bab 4</span><h3>Cari &amp; periksa</h3><p class="tiny">Uji lokasi, buat viewing, banding sekurang-kurangnya tiga pilihan.</p></div></div>
+    <div class="ms l"><div class="mc"><span class="pill c">Bab 5 &amp; 6</span><h3>Tawaran &amp; booking</h3><p class="tiny">Semua terma bertulis. Sahkan penerima wang sebelum membayar.</p></div><div class="mdot c"><svg><use href="#i-pen"/></svg><i>5</i></div><div></div></div>
+    <div class="ms r"><div></div><div class="mdot c"><svg><use href="#i-scale"/></svg><i>6</i></div><div class="mc"><span class="pill c">Bab 5, 6 &amp; 8</span><h3>Peguam, SPA &amp; pinjaman</h3><p class="tiny">Carian hak milik, penilaian bank, tandatangan SPA dan dokumen pembiayaan.</p></div></div>
+    <div class="ms l"><div class="mc"><span class="pill a">Bab 7</span><h3>Bayar &amp; sempurnakan</h3><p class="tiny">Kos sebenar, duti setem, baki harga atau bayaran progresif.</p></div><div class="mdot a"><svg><use href="#i-receipt"/></svg><i>7</i></div><div></div></div>
+    <div class="ms r"><div></div><div class="mdot a"><svg><use href="#i-key"/></svg><i>8</i></div><div class="mc"><span class="pill a">Bab 9</span><h3>Kunci &amp; defect</h3><p class="tiny">Serahan milikan, rekod keadaan rumah, aduan defect dalam tempoh.</p></div></div>
+    <div class="finish"><svg><use href="#i-home"/></svg><span>Rumah yang <b>mampu dimiliki</b>, bukan sekadar berjaya dibeli</span></div>
+  </div>
+</section>
+
+<!-- ============ BAB 1 ============ -->
+<section class="page num" id="b1" data-run="Bab 1 · Persediaan sebelum membeli rumah">
+  <div class="chead">
+    <div class="big">01</div>
+    <div class="kicker">Bab 1</div>
+    <h1>Persediaan sebelum membeli rumah</h1>
+    <p>Membeli rumah ialah komitmen kewangan jangka panjang. Sebelum melihat iklan atau membayar booking, pastikan anda jelas tentang tujuan, keperluan dan kemampuan.</p>
+    <div class="chips"><span>Tujuan</span><span>Keperluan vs kehendak</span><span>Had bajet</span><span>Dana kecemasan</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-flag"/></svg></div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">1.1</span>Kenal pasti tujuan pembelian</h2>
+    <p>Tanya diri sendiri: adakah rumah ini untuk didiami, untuk keluarga, sebagai tempat tinggal selepas berkahwin, atau sebagai pelaburan? Tujuan akan mempengaruhi lokasi, jenis rumah, keluasan, kemudahan dan tempoh pemilikan.</p>
+    <div class="grid g3">
+      <div class="card"><div class="ico"><svg><use href="#i-home"/></svg></div><h4>Untuk didiami</h4><p class="tiny" style="margin:0">Utamakan keselesaan, perjalanan harian, keselamatan, kejiranan dan kos penyelenggaraan.</p></div>
+      <div class="card amber"><div class="ico a"><svg><use href="#i-users"/></svg></div><h4>Untuk keluarga</h4><p class="tiny" style="margin:0">Fikirkan bilangan bilik, akses sekolah, klinik, pengangkutan dan keperluan ahli keluarga.</p></div>
+      <div class="card coral"><div class="ico c"><svg><use href="#i-trend"/></svg></div><h4>Untuk pelaburan</h4><p class="tiny" style="margin:0">Kaji permintaan sewa, kekosongan, penyelenggaraan, cukai, pembiayaan dan risiko harga. <b>Jangan bergantung pada janji pulangan.</b></p></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">1.2</span>Bezakan keperluan dan kehendak</h2>
+    <p class="small">Keperluan ialah perkara yang <b>mesti ada</b> supaya rumah sesuai didiami. Kehendak ialah ciri tambahan yang bagus <b>jika bajet mengizinkan</b>.</p>
+    <div class="vs">
+      <div class="col" style="background:var(--teal-xl)">
+        <div class="flex" style="gap:2mm;margin-bottom:1mm"><span class="pill g"><svg class="i"><use href="#i-check"/></svg> Mesti ada</span></div>
+        <h3>Keperluan</h3>
+        <ul><li>Lokasi dalam jarak perjalanan munasabah</li><li>Bilangan bilik mencukupi</li><li>Akses jalan dan kemudahan asas</li><li>Ansuran dan kos bulanan mampu ditanggung</li></ul>
+      </div>
+      <div class="mid"><span>VS</span></div>
+      <div class="col" style="background:var(--amber-l)">
+        <div class="flex" style="gap:2mm;margin-bottom:1mm"><span class="pill a"><svg class="i"><use href="#i-star"/></svg> Bonus</span></div>
+        <h3>Kehendak</h3>
+        <ul><li>Pemandangan atau tingkat tertentu</li><li>Reka bentuk dalaman tertentu</li><li>Kemudahan rekreasi tambahan</li><li>Renovasi atau perabot premium</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 1 · Persediaan sebelum membeli rumah">
+  <div class="sec">
+    <h2><span class="n">1.3</span>Tetapkan had bajet sendiri</h2>
+    <div class="grid" style="grid-template-columns:1fr 1fr;gap:3mm;margin-bottom:4mm">
+      <div class="card coral" style="padding:4mm"><div class="label" style="color:#A83C1B"><svg class="i"><use href="#i-x"/></svg> Jangan mula dengan</div><p style="font-family:Fraunces;font-weight:700;font-size:13pt;color:var(--deep);margin:1.5mm 0 0">"Bank boleh lulus berapa?"</p></div>
+      <div class="card" style="padding:4mm"><div class="label" style="color:var(--green)"><svg class="i"><use href="#i-check"/></svg> Mulakan dengan</div><p style="font-family:Fraunces;font-weight:700;font-size:12pt;color:var(--deep);margin:1.5mm 0 0">"Berapa bayaran bulanan yang masih membolehkan saya hidup selesa, menyimpan dan menghadapi kecemasan?"</p></div>
+    </div>
+    <div class="label" style="margin-bottom:2mm">Infografik · Kos bulanan sebenar pemilik rumah</div>
+    <div class="costring">
+      <div class="hub"><span>Bayaran<br>bulanan<br>sebenar</span></div>
+      <div class="cr c1"><svg><use href="#i-bank"/></svg>Ansuran rumah</div>
+      <div class="cr c2"><svg><use href="#i-tool"/></svg>Penyelenggaraan</div>
+      <div class="cr c3"><svg><use href="#i-piggy"/></svg>Sinking fund</div>
+      <div class="cr c4"><svg><use href="#i-receipt"/></svg>Cukai</div>
+      <div class="cr c5"><svg><use href="#i-shield"/></svg>Insurans / takaful</div>
+      <div class="cr c6"><svg><use href="#i-bolt"/></svg>Utiliti</div>
+      <div class="cr c7"><svg><use href="#i-car"/></svg>Pengangkutan</div>
+      <div class="cr c8"><svg><use href="#i-tool"/></svg>Pembaikan</div>
+    </div>
+    <p class="tiny center" style="margin-top:2mm">Ansuran hanyalah satu bahagian. Ambil kira semua kos di sekelilingnya sebelum menetapkan had harga.</p>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">1.4</span>Sediakan dana kecemasan</h2>
+    <div class="grid" style="grid-template-columns:62mm 1fr;gap:6mm;align-items:center">
+      <div class="jar">
+        <div class="jl">Simpanan anda</div>
+        <div class="jb">
+          <div class="ja" style="height:58%"><span>Deposit &amp;<br>kos pembelian</span></div>
+          <div class="je" style="height:42%"><svg class="i"><use href="#i-lock"/></svg><span>Dana kecemasan<br><b>jangan sentuh</b></span></div>
+        </div>
+      </div>
+      <div>
+        <p>Elakkan menggunakan <b>semua</b> simpanan untuk deposit dan kos pembelian. Selepas membeli rumah, anda masih memerlukan wang untuk:</p>
+        <div class="grid g2" style="gap:2mm">
+          <div class="chip"><svg class="i"><use href="#i-warn"/></svg> Kecemasan</div>
+          <div class="chip"><svg class="i"><use href="#i-tool"/></svg> Pembaikan</div>
+          <div class="chip"><svg class="i"><use href="#i-sofa"/></svg> Perabot asas</div>
+          <div class="chip"><svg class="i"><use href="#i-wallet"/></svg> Belanja harian</div>
+        </div>
+        <p class="tiny" style="margin-top:3mm">Jumlah yang sesuai bergantung pada kestabilan pendapatan dan tanggungan anda. Ilustrasi pembahagian di sebelah hanyalah konsep.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="check">
+    <h3><svg class="i"><use href="#i-list"/></svg> Checklist Bab 1</h3>
+    <ul>
+      <li>Tujuan pembelian rumah telah dikenal pasti.</li>
+      <li>Lokasi pilihan dan kawasan alternatif telah disenaraikan.</li>
+      <li>Keperluan utama dan kehendak telah dipisahkan.</li>
+      <li>Had harga dan ansuran bulanan telah ditetapkan.</li>
+      <li>Kos bulanan selepas berpindah telah dipertimbangkan.</li>
+      <li>Simpanan kecemasan tidak akan dihabiskan untuk pembelian.</li>
+      <li>Pasangan atau ahli keluarga yang terlibat telah berbincang.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BAB 2 ============ -->
+<section class="page num" id="b2" data-run="Bab 2 · Kewangan, kemampuan dan pinjaman">
+  <div class="chead">
+    <div class="big">02</div>
+    <div class="kicker">Bab 2</div>
+    <h1>Kewangan, kemampuan dan pinjaman</h1>
+    <p>Kelulusan pinjaman bukan satu-satunya ukuran kemampuan. Fahami pendapatan, komitmen, rekod kredit, wang tunai yang diperlukan dan risiko perubahan kadar pembiayaan.</p>
+    <div class="chips"><span>Aliran tunai</span><span>DSR</span><span>CCRIS</span><span>Jenis pembiayaan</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-wallet"/></svg></div>
+  </div>
+
+  <h2><span class="n">2.1</span>Kira aliran tunai bulanan</h2>
+  <p>Senaraikan pendapatan bersih yang benar-benar diterima selepas potongan wajib. Kemudian senaraikan komitmen seperti kereta, pinjaman peribadi, kad kredit, pembiayaan pendidikan, nafkah, tanggungan keluarga dan komitmen lain.</p>
+
+  <div class="card line" style="padding:5mm">
+    <div class="flex" style="justify-content:space-between;align-items:flex-end;margin-bottom:3mm">
+      <div><div class="label">Infografik · Ke mana perginya RM5,000 sebulan?</div><div class="tiny">Contoh ilustrasi pendapatan bersih isi rumah</div></div>
+      <div class="stat" style="font-size:20pt">RM5,000</div>
+    </div>
+    <div class="sbar">
+      <div class="sg" style="width:20%;background:var(--coral)"><b>RM1,000</b></div>
+      <div class="sg" style="width:28%;background:var(--teal)"><b>RM1,400</b></div>
+      <div class="sg rest" style="width:52%"><b>RM2,600</b></div>
+    </div>
+    <div class="slegend">
+      <div style="width:27%"><i style="background:var(--coral)"></i>Komitmen sedia ada<br><span>Kereta RM700 + peribadi RM300</span></div>
+      <div style="width:30%"><i style="background:var(--teal)"></i>Anggaran ansuran rumah<br><span>Jumlah komitmen jadi RM2,400</span></div>
+      <div style="width:43%"><i class="rest"></i>Baki sebelum belanja hidup<br><span>Masih perlu menampung semua di bawah</span></div>
+    </div>
+    <div class="flex" style="gap:2mm;flex-wrap:wrap;margin-top:3.5mm;justify-content:flex-end">
+      <span class="chip sm"><svg class="i"><use href="#i-heart"/></svg> Makanan</span>
+      <span class="chip sm"><svg class="i"><use href="#i-car"/></svg> Pengangkutan</span>
+      <span class="chip sm"><svg class="i"><use href="#i-bolt"/></svg> Bil</span>
+      <span class="chip sm"><svg class="i"><use href="#i-users"/></svg> Tanggungan</span>
+      <span class="chip sm"><svg class="i"><use href="#i-piggy"/></svg> Simpanan</span>
+      <span class="chip sm"><svg class="i"><use href="#i-tool"/></svg> Penyelenggaraan</span>
+    </div>
+  </div>
+
+  <div class="grid" style="grid-template-columns:1fr 62mm;gap:5mm;margin-top:5mm;align-items:start">
+    <table>
+      <tr><th>Butiran</th><th style="text-align:right">Contoh sebulan</th></tr>
+      <tr><td>Pendapatan bersih isi rumah</td><td class="r">RM5,000</td></tr>
+      <tr><td>Ansuran kereta</td><td class="r">RM700</td></tr>
+      <tr><td>Pembiayaan peribadi</td><td class="r">RM300</td></tr>
+      <tr><td>Komitmen lain</td><td class="r">RM0</td></tr>
+      <tr><td>Jumlah komitmen sedia ada</td><td class="r">RM1,000</td></tr>
+      <tr><td>Anggaran ansuran rumah</td><td class="r">RM1,400</td></tr>
+      <tr><td>Jumlah komitmen selepas rumah</td><td class="r">RM2,400</td></tr>
+      <tr class="tot"><td>Baki sebelum belanja hidup</td><td class="r">RM2,600</td></tr>
+    </table>
+    <div class="note warn" style="margin:0"><span class="ni"><svg><use href="#i-warn"/></svg></span><b>Ilustrasi sahaja</b>Baki RM2,600 masih perlu menampung makanan, pengangkutan, bil, tanggungan, simpanan, penyelenggaraan rumah dan perbelanjaan lain. Jangan membuat keputusan berdasarkan nisbah semata-mata.</div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 2 · Kewangan, kemampuan dan pinjaman">
+  <h2><span class="n">2.2</span>Apa itu DSR?</h2>
+  <p><b>Debt Service Ratio (DSR)</b> ialah ukuran yang lazim digunakan institusi kewangan untuk menilai komitmen hutang berbanding pendapatan yang diambil kira. Kaedah pengiraan, jenis pendapatan dan komitmen yang dimasukkan boleh berbeza antara bank. <b>Tiada satu angka DSR universal yang menjamin kelulusan.</b></p>
+
+  <div class="dsr">
+    <div class="formula">
+      <div class="label" style="color:#9CC4C6">Konsep asas</div>
+      <div class="fx"><span class="fr"><span class="top">Jumlah komitmen hutang bulanan</span><span class="bot">Pendapatan yang diambil kira bank</span></span><span class="op">× 100%</span></div>
+      <div class="tiny" style="color:#BFDADA;margin-top:3mm">Contoh menggunakan angka 2.1: RM2,400 ÷ RM5,000 × 100% = <b style="color:var(--amber)">48%</b>. Bank anda mungkin mengira dengan cara berbeza.</div>
+    </div>
+    <div class="gauge">
+      <svg viewBox="0 0 200 120">
+        <path d="M20 105 A80 80 0 0 1 180 105" fill="none" stroke="#E3ECEC" stroke-width="20" stroke-linecap="round"/>
+        <path d="M20 105 A80 80 0 0 1 180 105" fill="none" stroke="#00939E" stroke-width="20" stroke-linecap="round" pathLength="100" stroke-dasharray="48 100"/>
+        <text x="100" y="92" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="34" fill="#0B3D45">48%</text>
+        <text x="100" y="114" text-anchor="middle" font-family="Jakarta" font-weight="700" font-size="9" fill="#4A6069">CONTOH DSR</text>
+      </svg>
+    </div>
+  </div>
+  <div class="note info" style="margin-top:4mm"><span class="ni"><svg><use href="#i-info"/></svg></span>Gunakan DSR sebagai alat memahami kedudukan kewangan, <b style="display:inline">bukan</b> jaminan permohonan akan diluluskan. Minta bank atau pegawai pembiayaan menerangkan pengiraan berdasarkan dokumen sebenar anda.</div>
+
+  <h2 class="mt"><span class="n">2.3</span>Semak rekod CCRIS dan laporan kredit</h2>
+  <p>CCRIS ialah sistem maklumat kredit yang dikendalikan <b>Bank Negara Malaysia</b>. Laporannya menunjukkan maklumat kemudahan kredit dan sejarah pembayaran yang dilaporkan oleh institusi kewangan peserta, termasuk rekod 12 bulan.</p>
+  <div class="label" style="margin:3mm 0 2mm">Infografik · Mitos vs fakta CCRIS</div>
+  <div class="myth">
+    <div class="mrow"><div class="m"><span class="pill r">✕ Mitos</span>CCRIS ialah senarai hitam.</div><div class="f"><span class="pill g">✓ Fakta</span>CCRIS <b>bukan</b> senarai hitam. Ia merekod maklumat kredit dan sejarah pembayaran.</div></div>
+    <div class="mrow"><div class="m"><span class="pill r">✕ Mitos</span>CCRIS yang lulus atau tolak pinjaman.</div><div class="f"><span class="pill g">✓ Fakta</span>CCRIS <b>tidak membuat keputusan</b> kelulusan pinjaman. Bank yang menilai.</div></div>
+    <div class="mrow"><div class="m"><span class="pill r">✕ Mitos</span>Maklumat salah tak boleh dibetulkan.</div><div class="f"><span class="pill g">✓ Fakta</span>Hubungi institusi kewangan yang melaporkan maklumat tersebut untuk semakan dan pembetulan.</div></div>
+  </div>
+  <div class="steps-h mt">
+    <div><span>1</span>Semak laporan sendiri melalui <b>eCCRIS</b></div>
+    <div><span>2</span>Kenal pasti maklumat tidak tepat</div>
+    <div><span>3</span>Hubungi institusi pelapor untuk pembetulan</div>
+    <div><span>4</span>Ingat: laporan kredit lain mungkin ada maklumat tambahan</div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 2 · Kewangan, kemampuan dan pinjaman">
+  <h2><span class="n">2.4</span>Fahami jenis pembiayaan</h2>
+  <div class="grid g2" style="gap:3mm">
+    <div class="card"><div class="flex" style="gap:3mm"><div class="ico fill" style="margin:0"><svg><use href="#i-bank"/></svg></div><h4 style="margin:0">Pembiayaan konvensional</h4></div><p class="tiny" style="margin:2mm 0 0">Lazimnya menggunakan kadar faedah dan terma pinjaman yang ditetapkan dalam perjanjian.</p></div>
+    <div class="card"><div class="flex" style="gap:3mm"><div class="ico fill" style="margin:0"><svg><use href="#i-star"/></svg></div><h4 style="margin:0">Pembiayaan Islam</h4></div><p class="tiny" style="margin:2mm 0 0">Struktur patuh Syariah dengan istilah seperti kadar keuntungan. Fahami kadar efektif, jumlah bayaran dan terma produk.</p></div>
+    <div class="card amber"><div class="flex" style="gap:3mm"><div class="ico fill c" style="margin:0;background:#D9960F"><svg><use href="#i-wave"/></svg></div><h4 style="margin:0">Kadar terapung</h4></div><p class="tiny" style="margin:2mm 0 0">Boleh berubah mengikut kadar rujukan dan terma bank. Ansuran atau tempoh mungkin terkesan apabila kadar berubah.</p></div>
+    <div class="card amber"><div class="flex" style="gap:3mm"><div class="ico fill" style="margin:0;background:#D9960F"><svg><use href="#i-percent"/></svg></div><h4 style="margin:0">Margin pembiayaan</h4></div><p class="tiny" style="margin:2mm 0 0">Tidak semestinya sama untuk semua pembeli atau hartanah.</p></div>
+  </div>
+
+  <div class="card line mt" style="padding:5mm">
+    <div class="label">Infografik · Tempoh lebih panjang = ansuran lebih rendah, tetapi kos lebih tinggi</div>
+    <p class="tiny" style="margin:1mm 0 4mm">Ilustrasi konsep: pembiayaan RM270,000 pada kadar tetap andaian 4% setahun. Bukan tawaran bank; kadar sebenar berubah dan berbeza.</p>
+    <div class="grid g2" style="gap:8mm">
+      <div>
+        <h4>Ansuran bulanan</h4>
+        <div class="hbar"><span class="hl">25 tahun</span><div><i style="width:100%;background:var(--teal)"></i></div><b>RM1,425</b></div>
+        <div class="hbar"><span class="hl">30 tahun</span><div><i style="width:90.5%;background:var(--teal)"></i></div><b>RM1,289</b></div>
+        <div class="hbar"><span class="hl">35 tahun</span><div><i style="width:83.9%;background:var(--teal)"></i></div><b>RM1,195</b></div>
+        <p class="tiny" style="margin-top:1.5mm">Turun sekitar RM230 sebulan dari 25 ke 35 tahun.</p>
+      </div>
+      <div>
+        <h4>Jumlah faedah / keuntungan dibayar</h4>
+        <div class="hbar"><span class="hl">25 tahun</span><div><i style="width:67.9%;background:var(--coral)"></i></div><b>RM157,548</b></div>
+        <div class="hbar"><span class="hl">30 tahun</span><div><i style="width:83.6%;background:var(--coral)"></i></div><b>RM194,048</b></div>
+        <div class="hbar"><span class="hl">35 tahun</span><div><i style="width:100%;background:var(--coral)"></i></div><b>RM232,107</b></div>
+        <p class="tiny" style="margin-top:1.5mm">Naik sekitar RM74,500 sepanjang tempoh.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="mt"><span class="n">2.5</span>Dapatkan semakan awal pembiayaan</h2>
+  <p>Sebelum membuat komitmen kepada sesuatu rumah, berbincang dengan beberapa institusi kewangan atau pegawai pembiayaan yang sah. Berikan maklumat pendapatan dan komitmen yang tepat. <b>Semakan awal bukan kelulusan muktamad</b> — bank masih perlu menilai hartanah, dokumen, penilaian dan profil pemohon.</p>
+
+  <div class="check">
+    <h3><svg class="i"><use href="#i-list"/></svg> Checklist Bab 2</h3>
+    <ul>
+      <li>Pendapatan bersih dan sumber pendapatan telah disenaraikan.</li>
+      <li>Semua komitmen bulanan telah direkodkan.</li>
+      <li>Laporan CCRIS telah disemak.</li>
+      <li>Dokumen pendapatan telah dikumpulkan.</li>
+      <li>Anggaran ansuran dibandingkan dengan bajet isi rumah.</li>
+      <li>Beberapa pilihan pembiayaan telah dibandingkan.</li>
+      <li>Kos pembiayaan, kadar, tempoh dan syarat telah difahami.</li>
+      <li>Semakan awal tidak dianggap sebagai kelulusan muktamad.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BAB 3 ============ -->
+<section class="page num" id="b3" data-run="Bab 3 · Kenali jenis hartanah dan hak milik">
+  <div class="chead">
+    <div class="big">03</div>
+    <div class="kicker">Bab 3</div>
+    <h1>Kenali jenis hartanah dan hak milik</h1>
+    <p>Istilah hartanah boleh mengelirukan pembeli baharu. Fahami ciri asas sebelum memilih rumah kerana ia boleh mempengaruhi kos, penggunaan, pindah milik dan kelulusan.</p>
+    <div class="chips"><span>Subsale vs undercon</span><span>Freehold vs leasehold</span><span>Individu vs strata</span><span>Sekatan</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-layers"/></svg></div>
+  </div>
+
+  <h2><span class="n">3.1</span>Subsale dan undercon</h2>
+  <div class="cmp">
+    <div class="ch"><div></div><div class="hd t"><svg><use href="#i-home"/></svg>Subsale</div><div class="hd c"><svg><use href="#i-crane"/></svg>Undercon</div></div>
+    <div class="cr2"><div class="k"><svg class="i"><use href="#i-users"/></svg>Dibeli daripada</div><div>Pemilik sedia ada.</div><div>Pemaju, bagi projek yang sedang dibina atau belum siap.</div></div>
+    <div class="cr2"><div class="k"><svg class="i"><use href="#i-eye"/></svg>Cara menilai</div><div>Rumah lazimnya boleh dilihat secara fizikal.</div><div>Berdasarkan pelan, spesifikasi dan rumah contoh.</div></div>
+    <div class="cr2"><div class="k"><svg class="i"><use href="#i-warn"/></svg>Risiko utama</div><div>Keadaan sebenar rumah perlu diperiksa.</div><div>Kelewatan pembinaan dan isu serahan perlu difahami.</div></div>
+    <div class="cr2"><div class="k"><svg class="i"><use href="#i-chat"/></svg>Harga &amp; terma</div><div>Dirunding dengan penjual.</div><div>Berdasarkan tawaran pemaju serta SPA berkaitan.</div></div>
+    <div class="cr2 last"><div class="k"><svg class="i"><use href="#i-book"/></svg>Rujuk</div><div><span class="pill t">Bab 5</span></div><div><span class="pill c">Bab 6</span></div></div>
+  </div>
+
+  <h2 class="mt"><span class="n">3.2</span>Freehold dan leasehold</h2>
+  <div class="tenure">
+    <div class="trow">
+      <div class="tl"><b>Freehold</b><span class="tiny">Pegangan selama-lamanya</span></div>
+      <div class="tbar fh"><span>tertakluk kepada undang-undang dan syarat hak milik</span><svg><use href="#i-inf"/></svg></div>
+    </div>
+    <div class="trow">
+      <div class="tl"><b>Leasehold</b><span class="tiny">Pegangan tempoh pajakan</span></div>
+      <div class="tbar lh"><div class="used"><span>Tempoh telah berlalu</span></div><div class="left"><span>Baki tempoh pajakan</span></div><div class="end"><svg class="i"><use href="#i-flag"/></svg> Tamat pajakan</div></div>
+    </div>
+  </div>
+  <div class="grid g2 mt" style="gap:3mm">
+    <div class="card"><h4>Bagi leasehold, semak:</h4><ul class="dots tiny" style="margin:0"><li>Baki tempoh pajakan</li><li>Syarat pindah milik</li><li>Keperluan kebenaran pihak berkuasa negeri</li><li>Implikasi pembiayaan</li></ul></div>
+    <div class="card amber"><h4>Freehold pun perlu disemak</h4><p class="tiny" style="margin:0">Hartanah freehold juga boleh mempunyai <b>sekatan kepentingan</b> atau <b>syarat nyata</b>. Jangan anggap freehold bermaksud tiada syarat.</p></div>
+  </div>
+
+  </section>
+<section class="page num" data-run="Bab 3 · Kenali jenis hartanah dan hak milik">
+  <h2><span class="n">3.3</span>Hak milik individu dan strata</h2>
+  <div class="grid g2" style="gap:4mm">
+    <div class="title-card">
+      <svg viewBox="0 0 160 90" class="tc-art"><rect x="0" y="78" width="160" height="12" fill="#D9F0F0"/><rect x="20" y="40" width="52" height="38" fill="#00939E"/><path d="M14 42 L46 16 L78 42z" fill="#0B3D45"/><rect x="40" y="58" width="12" height="20" fill="#FFF8EF"/><rect x="88" y="40" width="52" height="38" fill="#00939E" opacity=".55"/><path d="M82 42 L114 16 L146 42z" fill="#0B3D45" opacity=".55"/><path d="M80 30v48" stroke="#E8623A" stroke-width="2" stroke-dasharray="4 3"/></svg>
+      <h3>Hak milik individu</h3>
+      <p class="tiny" style="margin:0">Lazimnya berkaitan lot tanah atau unit yang mempunyai hak milik berasingan.</p>
+    </div>
+    <div class="title-card">
+      <svg viewBox="0 0 160 90" class="tc-art"><rect x="0" y="78" width="160" height="12" fill="#D9F0F0"/><rect x="46" y="8" width="68" height="70" fill="#0B3D45"/><g fill="#F4B740"><rect x="54" y="16" width="14" height="10"/><rect x="73" y="16" width="14" height="10"/><rect x="92" y="16" width="14" height="10"/><rect x="54" y="32" width="14" height="10" fill="#E8623A"/><rect x="73" y="32" width="14" height="10"/><rect x="92" y="32" width="14" height="10"/><rect x="54" y="48" width="14" height="10"/><rect x="73" y="48" width="14" height="10"/><rect x="92" y="48" width="14" height="10"/></g><rect x="73" y="64" width="14" height="14" fill="#FFF8EF"/><circle cx="26" cy="66" r="11" fill="#00939E"/><circle cx="134" cy="66" r="11" fill="#00939E"/></svg>
+      <h3>Hak milik strata</h3>
+      <p class="tiny" style="margin:0">Untuk petak dalam pembangunan berstrata seperti pangsapuri, kondominium dan sesetengah pembangunan bertingkat atau bertanah.</p>
+    </div>
+  </div>
+  <div class="flex mt" style="gap:2mm;flex-wrap:wrap"><span class="label" style="margin-right:1mm">Pemilik strata perlu faham:</span><span class="chip sm">Caj penyelenggaraan</span><span class="chip sm">Sinking fund</span><span class="chip sm">Peraturan pengurusan</span><span class="chip sm">Kemudahan bersama</span></div>
+
+  <h2 class="mt2"><span class="n">3.4</span>Sekatan dan kategori kegunaan</h2>
+  <p class="small">Jangan membuat kesimpulan hanya berdasarkan iklan. <b>Peguam</b> perlu membuat carian dan menasihati tentang kesan undang-undang. Perkara yang perlu disemak:</p>
+  <div class="grid g3" style="gap:2mm">
+    <div class="tag"><svg class="i"><use href="#i-layers"/></svg>Kategori kegunaan tanah</div>
+    <div class="tag"><svg class="i"><use href="#i-doc"/></svg>Syarat nyata</div>
+    <div class="tag"><svg class="i"><use href="#i-lock"/></svg>Sekatan kepentingan</div>
+    <div class="tag"><svg class="i"><use href="#i-flag"/></svg>Status lot Bumiputera</div>
+    <div class="tag"><svg class="i"><use href="#i-warn"/></svg>Kaveat</div>
+    <div class="tag"><svg class="i"><use href="#i-bank"/></svg>Gadaian &amp; kebenaran</div>
+  </div>
+
+  <div class="check mt2">
+    <h3><svg class="i"><use href="#i-list"/></svg> Checklist Bab 3</h3>
+    <ul>
+      <li>Jenis transaksi dikenal pasti: subsale atau undercon.</li>
+      <li>Status freehold atau leasehold disahkan.</li>
+      <li>Jenis hak milik dikenal pasti.</li>
+      <li>Kategori kegunaan dan syarat nyata disemak.</li>
+      <li>Sebarang sekatan kepentingan dikenal pasti.</li>
+      <li>Status lot Bumiputera atau syarat khas disemak jika berkaitan.</li>
+      <li>Status strata dan caj pengurusan disemak jika berkaitan.</li>
+    </ul>
+  </div>
+  <div class="note tip mt2"><span class="ni"><svg><use href="#i-bulb"/></svg></span><b>Tip pantas</b>Tentukan jenis transaksi dahulu: subsale atau undercon. Ia menentukan dokumen yang perlu disemak, cara bayaran dibuat dan risiko yang perlu anda urus. Jika ragu-ragu tentang hak milik atau sekatan, tanya peguam sebelum membayar apa-apa.</div>
+</section>
+<section class="page num" id="b4" data-run="Bab 4 · Mencari, memilih dan memeriksa rumah">
+  
+
+  
+  <div class="chead">
+    <div class="big">04</div>
+    <div class="kicker">Bab 4</div>
+    <h1>Mencari, memilih dan memeriksa rumah</h1>
+    <p>Jangan memilih rumah hanya berdasarkan gambar, harga promosi atau kata-kata penjual. Bandingkan beberapa pilihan dan periksa perkara yang boleh menjejaskan keselesaan serta kos.</p>
+    <div class="chips"><span>Lokasi</span><span>Viewing</span><span>Rumah contoh</span><span>Perbandingan</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-search"/></svg></div>
+  </div>
+
+  <h2><span class="n">4.1</span>Pilih lokasi berdasarkan rutin sebenar</h2>
+  <div class="grid g3" style="gap:3mm">
+    <div class="loc"><div class="ico fill"><svg><use href="#i-clock"/></svg></div><p>Uji perjalanan ke tempat kerja pada <b>waktu puncak</b> jika boleh.</p></div>
+    <div class="loc"><div class="ico fill"><svg><use href="#i-bus"/></svg></div><p>Semak akses jalan, <b>pengangkutan awam</b> dan laluan alternatif.</p></div>
+    <div class="loc"><div class="ico fill"><svg><use href="#i-school"/></svg></div><p>Kenal pasti <b>sekolah, klinik, hospital</b>, kedai dan kemudahan harian.</p></div>
+    <div class="loc"><div class="ico fill c"><svg><use href="#i-moon"/></svg></div><p>Perhatikan kejiranan pada waktu <b>siang dan malam</b>.</p></div>
+    <div class="loc"><div class="ico fill c"><svg><use href="#i-wave"/></svg></div><p>Semak sejarah atau <b>risiko banjir</b> dan tanya penduduk sekitar.</p></div>
+    <div class="loc"><div class="ico fill c"><svg><use href="#i-cone"/></svg></div><p>Pertimbangkan <b>pembangunan sekitar</b> yang boleh ubah trafik, bunyi atau persekitaran.</p></div>
+  </div>
+
+  <h2 class="mt"><span class="n">4.2</span>Semasa viewing rumah subsale</h2>
+  <p class="small">Minta kebenaran untuk mengambil gambar atau video. Jangan hanya melihat ruang tamu yang telah dikemas. Infografik di bawah menunjukkan titik-titik yang wajar anda periksa.</p>
+
+  <div class="inspect">
+    <svg viewBox="0 0 520 300" class="ins-art">
+      <rect x="0" y="282" width="520" height="18" fill="#D9F0F0"/>
+      <!-- house section -->
+      <path d="M60 120 L260 20 L460 120 Z" fill="#E8623A"/>
+      <rect x="80" y="120" width="360" height="162" fill="#FFF8EF" stroke="#0B3D45" stroke-width="3"/>
+      <path d="M80 200 H440" stroke="#0B3D45" stroke-width="3"/>
+      <path d="M260 120 V282" stroke="#0B3D45" stroke-width="3"/>
+      <!-- stains & cracks -->
+      <path d="M120 128 q10 10 24 4 q12 -4 18 6" fill="none" stroke="#B9A27A" stroke-width="6" opacity=".55"/>
+      <path d="M380 150 l-8 14 l7 6 l-9 16" fill="none" stroke="#7A5A41" stroke-width="2.5"/>
+      <!-- window & door -->
+      <rect x="300" y="140" width="56" height="42" fill="#D9F0F0" stroke="#0B3D45" stroke-width="3"/>
+      <path d="M328 140v42" stroke="#0B3D45" stroke-width="2"/>
+      <rect x="200" y="220" width="40" height="62" fill="#0B3D45"/>
+      <!-- bathroom -->
+      <rect x="290" y="232" width="60" height="30" rx="12" fill="#fff" stroke="#0B3D45" stroke-width="3"/>
+      <path d="M380 282 V236 h20" fill="none" stroke="#00939E" stroke-width="4"/>
+      <circle cx="404" cy="244" r="4" fill="#00939E"/>
+      <!-- socket -->
+      <rect x="110" y="248" width="18" height="14" rx="2" fill="#fff" stroke="#0B3D45" stroke-width="2.5"/>
+      <rect x="140" y="248" width="40" height="34" fill="#00939E" opacity=".25"/>
+      <!-- car -->
+      <rect x="455" y="252" width="56" height="22" rx="8" fill="#0B3D45"/><circle cx="470" cy="276" r="6" fill="#16313A"/><circle cx="498" cy="276" r="6" fill="#16313A"/>
+      <!-- markers -->
+      <g font-family="Jakarta" font-weight="800" font-size="13" text-anchor="middle" fill="#fff">
+        <circle cx="260" cy="66" r="13" fill="#0B3D45"/><text x="260" y="71">1</text>
+        <circle cx="150" cy="150" r="13" fill="#0B3D45"/><text x="150" y="155">2</text>
+        <circle cx="395" cy="172" r="13" fill="#0B3D45"/><text x="395" y="177">3</text>
+        <circle cx="328" cy="196" r="13" fill="#0B3D45" transform="translate(0 -8)"/><text x="328" y="193">4</text>
+        <circle cx="220" cy="210" r="13" fill="#0B3D45"/><text x="220" y="215">5</text>
+        <circle cx="392" cy="218" r="13" fill="#0B3D45"/><text x="392" y="223">6</text>
+        <circle cx="119" cy="232" r="13" fill="#0B3D45"/><text x="119" y="237">7</text>
+        <circle cx="483" cy="236" r="13" fill="#0B3D45"/><text x="483" y="241">8</text>
+      </g>
+    </svg>
+    <ol class="ins-list">
+      <li><b>Bumbung / loteng</b> — jika akses selamat dan dibenarkan</li>
+      <li><b>Siling</b> — kesan lembap, kebocoran, kulat</li>
+      <li><b>Dinding</b> — rekahan dan bau hapak</li>
+      <li><b>Tingkap</b> — buka, tutup dan kunci</li>
+      <li><b>Pintu</b> — engsel, kunci, keadaan bingkai</li>
+      <li><b>Paip &amp; bilik air</b> — tekanan air dan saliran</li>
+      <li><b>Soket &amp; suis</b> — semak visual sahaja</li>
+      <li><b>Parkir</b> — tempat letak kereta dan laluan masuk</li>
+    </ol>
+  </div>
+  <div class="note warn" style="margin-top:3mm"><span class="ni"><svg><use href="#i-bolt"/></svg></span>Periksa soket dan suis secara visual sahaja — <b style="display:inline">jangan buka panel elektrik</b>. Bagi rumah bertingkat, periksa juga ruang bersama dan kemudahan bangunan. Buka pintu kabinet yang dibenarkan dan perhatikan lantai yang tidak rata.</div>
+
+  </section>
+<section class="page num" data-run="Bab 4 · Mencari, memilih dan memeriksa rumah">
+  <h2><span class="n">4.3</span>Semasa melawat projek undercon</h2>
+  <div class="grid" style="grid-template-columns:1fr 1fr;gap:4mm">
+    <div class="card coral">
+      <div class="flex" style="gap:2mm"><svg class="i" style="width:5mm;height:5mm;color:var(--coral)"><use href="#i-sofa"/></svg><h4 style="margin:0">Rumah contoh mungkin ada…</h4></div>
+      <p class="tiny" style="margin:2mm 0 0">Perabot, lampu, kabinet atau kemasan tambahan yang <b>tidak termasuk dalam harga</b>.</p>
+    </div>
+    <div class="card">
+      <div class="flex" style="gap:2mm"><svg class="i" style="width:5mm;height:5mm;color:var(--teal)"><use href="#i-doc"/></svg><h4 style="margin:0">Jadi, minta secara bertulis</h4></div>
+      <p class="tiny" style="margin:2mm 0 0">Senarai spesifikasi dan senarai kelengkapan yang diserahkan. Bandingkan dengan pelan lantai.</p>
+    </div>
+  </div>
+  <p class="small mt">Semak juga lokasi sebenar tapak, akses, persekitaran dan kemajuan pembinaan.</p>
+
+  <h2 class="mt"><span class="n">4.4</span>Bandingkan pilihan secara objektif</h2>
+  <p class="small">Isi jadual ini selepas setiap viewing. Perbandingan bertulis mengelakkan keputusan dibuat berdasarkan emosi atau tekanan jualan.</p>
+  <table class="fill cmp3">
+    <tr><th>Kriteria</th><th>Rumah A</th><th>Rumah B</th><th>Rumah C</th></tr>
+    <tr><td>Harga jualan</td><td></td><td></td><td></td></tr>
+    <tr><td>Anggaran ansuran</td><td></td><td></td><td></td></tr>
+    <tr><td>Kos awal</td><td></td><td></td><td></td></tr>
+    <tr><td>Jarak ke tempat kerja</td><td></td><td></td><td></td></tr>
+    <tr><td>Keadaan rumah / spesifikasi</td><td></td><td></td><td></td></tr>
+    <tr><td>Caj penyelenggaraan</td><td></td><td></td><td></td></tr>
+    <tr><td>Risiko atau isu yang ditemui</td><td></td><td></td><td></td></tr>
+    <tr><td>Kelebihan utama</td><td></td><td></td><td></td></tr>
+  </table>
+
+  <div class="check mt2">
+    <h3><svg class="i"><use href="#i-list"/></svg> Checklist viewing</h3>
+    <ul>
+      <li>Keadaan luar bangunan dan kawasan sekeliling diperiksa.</li>
+      <li>Dinding, siling dan lantai diperiksa.</li>
+      <li>Tanda kebocoran, kelembapan atau kulat diperhatikan.</li>
+      <li>Pintu, tingkap dan kunci diuji jika dibenarkan.</li>
+      <li>Paip, tekanan air dan saliran diperiksa jika boleh.</li>
+      <li>Soket dan suis diperiksa secara visual; jangan buka panel elektrik.</li>
+      <li>Bilik air dan kawasan basah diperiksa.</li>
+      <li>Bumbung atau ruang loteng diperiksa jika akses selamat dan dibenarkan.</li>
+      <li>Tempat letak kereta dan laluan masuk disahkan.</li>
+      <li>Kemudahan, caj dan peraturan pengurusan ditanya.</li>
+      <li>Gambar dan nota disimpan untuk perbandingan.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BAB 5 ============ -->
+<section class="page num" id="b5" data-run="Bab 5 · Proses membeli rumah subsale">
+  <div class="chead">
+    <div class="big">05</div>
+    <div class="kicker">Bab 5 · Laluan 2A</div>
+    <h1>Proses membeli rumah subsale</h1>
+    <p>Subsale ialah pembelian rumah daripada pemilik sedia ada. Terma sebenar bergantung pada keadaan hak milik, pembiayaan, persetujuan pihak berkaitan dan kandungan perjanjian jual beli.</p>
+    <div class="chips"><span>10 langkah</span><span>Deposit selamat</span><span>Penilaian bank</span><span>Penyempurnaan</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-home"/></svg></div>
+  </div>
+
+  <h2><span class="n">5.1</span>Aliran umum transaksi subsale</h2>
+  <p class="small" style="margin-bottom:4mm">Infografik 10 langkah, dikumpulkan kepada empat fasa.</p>
+  <div class="flow10">
+    <div class="phase">
+      <div class="ph t"><span>Fasa 1</span>Pilih &amp; runding</div>
+      <div class="fs"><i>1</i><p>Kenal pasti rumah dan buat <b>viewing</b>.</p></div>
+      <div class="fs"><i>2</i><p><b>Runding harga</b> serta terma penting dengan penjual.</p></div>
+      <div class="fs"><i>3</i><p>Semak identiti pihak, status hartanah dan dokumen asas melalui ejen serta peguam.</p></div>
+    </div>
+    <div class="phase">
+      <div class="ph c"><span>Fasa 2</span>Tawaran &amp; deposit</div>
+      <div class="fs c"><i>4</i><p>Tandatangan <b>dokumen tawaran / booking</b>: harga, deposit, tempoh dan syarat pemulangan wang.</p></div>
+      <div class="fs c"><i>5</i><p>Serah deposit hanya ikut <b>arahan bertulis</b> kepada penerima yang disahkan. Dapatkan resit rasmi.</p></div>
+    </div>
+    <div class="phase">
+      <div class="ph t"><span>Fasa 3</span>Peguam &amp; bank</div>
+      <div class="fs"><i>6</i><p>Lantik <b>peguam</b> dan kemukakan dokumen kepada bank untuk pembiayaan.</p></div>
+      <div class="fs"><i>7</i><p>Bank boleh arahkan <b>penilaian hartanah</b> dan membuat penilaian kredit.</p></div>
+      <div class="fs"><i>8</i><p>Semak dan tandatangan <b>SPA</b> serta dokumen pembiayaan selepas faham terma.</p></div>
+    </div>
+    <div class="phase">
+      <div class="ph a"><span>Fasa 4</span>Penyempurnaan</div>
+      <div class="fs a"><i>9</i><p>Peguam urus carian, kebenaran, pindah milik atau penyerahhakan, bayaran dan pendaftaran.</p></div>
+      <div class="fs a"><i>10</i><p>Syarat dipenuhi &amp; baki harga dibayar → <b>serahan milikan kosong / kunci</b> ikut SPA.</p></div>
+    </div>
+  </div>
+  <div class="label" style="margin:5mm 0 2mm">Siapa terlibat dalam transaksi subsale?</div>
+  <div class="roles">
+    <div><span class="ri"><svg><use href="#i-users"/></svg></span><b>Anda</b><small>Pembeli: semak, bayar, tandatangan</small></div>
+    <div><span class="ri"><svg><use href="#i-home"/></svg></span><b>Penjual</b><small>Pemilik sedia ada</small></div>
+    <div><span class="ri"><svg><use href="#i-chat"/></svg></span><b>Ejen</b><small>Perantara, jika ada</small></div>
+    <div><span class="ri c"><svg><use href="#i-scale"/></svg></span><b>Peguam</b><small>SPA, carian, pindah milik</small></div>
+    <div><span class="ri c"><svg><use href="#i-bank"/></svg></span><b>Bank</b><small>Pembiayaan &amp; penilaian</small></div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 5 · Proses membeli rumah subsale">
+  <h2><span class="n">5.2</span>Deposit dan booking</h2>
+  <p>Dalam pasaran subsale, deposit awal sering dipersetujui antara pihak dan merupakan sebahagian daripada deposit keseluruhan. <b>Amalan lazim bukan pengganti kepada terma bertulis.</b> Pastikan dokumen menyatakan:</p>
+  <div class="grid g3" style="gap:2mm;margin-bottom:4mm">
+    <div class="tag"><svg class="i"><use href="#i-wallet"/></svg>Jumlah deposit</div>
+    <div class="tag"><svg class="i"><use href="#i-id"/></svg>Penerima &amp; akaun penerima</div>
+    <div class="tag"><svg class="i"><use href="#i-cal"/></svg>Tarikh akhir SPA</div>
+    <div class="tag"><svg class="i"><use href="#i-swap"/></svg>Bila deposit dipulang / dilucut</div>
+    <div class="tag" style="grid-column:span 2"><svg class="i"><use href="#i-bank"/></svg>Apa berlaku jika pinjaman tidak diluluskan</div>
+  </div>
+
+  <div class="safe">
+    <div class="safe-h"><svg><use href="#i-shield"/></svg><div><div class="label" style="color:#9CC4C6">Infografik</div><h3 style="color:#fff;margin:0">Sebelum pindah sebarang wang</h3></div></div>
+    <div class="safe-flow">
+      <div><span>1</span>Sahkan identiti ejen, firma atau pemegang amanah</div>
+      <div><span>2</span>Sahkan nombor akaun &amp; arahan bayaran melalui <b>saluran berasingan</b></div>
+      <div><span>3</span>Pastikan bukan akaun peribadi yang tidak dapat disahkan</div>
+      <div><span>4</span>Bayar ikut arahan bertulis &amp; simpan resit rasmi</div>
+    </div>
+    <div class="safe-stop"><svg class="i"><use href="#i-warn"/></svg> Jika ragu-ragu: <b>HENTIKAN pembayaran</b> dan dapatkan pengesahan dahulu.</div>
+  </div>
+
+  <h2 class="mt2"><span class="n">5.3</span>Penilaian bank dan jurang harga</h2>
+  <p class="small">Bank mungkin melantik penilai untuk menentukan nilai pasaran. Jumlah pembiayaan boleh dikira berdasarkan harga belian <b>atau</b> nilai yang diterima bank, mengikut polisi dan terma. Jika nilai penilaian lebih rendah, anda mungkin perlu menyediakan wang tunai tambahan.</p>
+  <div class="card line" style="padding:5mm">
+    <div class="label">Infografik · Bila nilai bank lebih rendah daripada harga belian</div>
+    <p class="tiny" style="margin:1mm 0 3.5mm">Ilustrasi: harga RM300,000, margin andaian 90% dikira atas nilai bank. Bukan tawaran atau polisi mana-mana bank.</p>
+    <div class="vg">
+      <div class="vgl"><b>Nilai = harga</b><span>Nilai bank RM300,000</span></div>
+      <div class="vgb"><div class="seg t" style="width:90%">Pembiayaan RM270,000</div><div class="seg c" style="width:10%">RM30k</div></div>
+      <div class="vgl"><b>Nilai lebih rendah</b><span>Nilai bank RM285,000</span></div>
+      <div class="vgb"><div class="seg t" style="width:85.5%">Pembiayaan RM256,500</div><div class="seg c" style="width:14.5%">RM43.5k</div></div>
+    </div>
+    <div class="flex" style="justify-content:space-between;margin-top:3mm;align-items:center">
+      <div class="lg"><i style="background:var(--teal)"></i>Pembiayaan bank <i style="background:var(--coral);margin-left:4mm"></i>Wang tunai anda</div>
+      <div class="gapb"><svg class="i"><use href="#i-warn"/></svg> Tunai tambahan diperlukan: <b>RM13,500</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 5 · Proses membeli rumah subsale">
+  <h2><span class="n">5.4</span>Tempoh penyempurnaan</h2>
+  <p>SPA biasanya menetapkan tempoh penyempurnaan dan, jika dipersetujui, tempoh lanjutan serta faedah lewat. Rujuk peguam kepada <b>tarikh sebenar dalam SPA</b> — jangan bergantung pada anggaran umum seperti "tiga bulan".</p>
+  <div class="timeline-c">
+    <div class="tc-bar">
+      <div class="tc-a"><span>Tempoh penyempurnaan</span></div>
+      <div class="tc-b"><span>Tempoh lanjutan<br><small>jika dipersetujui</small></span></div>
+      <div class="tc-c"><span>Faedah lewat<br><small>ikut SPA</small></span></div>
+    </div>
+    <div class="tc-ticks"><span><svg class="i"><use href="#i-pen"/></svg> SPA ditandatangani</span><span>Tarikh akhir asal</span><span>Tarikh akhir lanjutan</span></div>
+  </div>
+  <div class="label" style="margin:5mm 0 2mm">Perkara yang boleh mempengaruhi tempoh</div>
+  <div class="grid g4" style="gap:2mm">
+    <div class="mini-c"><svg><use href="#i-doc"/></svg>Status hak milik</div>
+    <div class="mini-c"><svg><use href="#i-lock"/></svg>Kebenaran pindah milik</div>
+    <div class="mini-c"><svg><use href="#i-bank"/></svg>Pelepasan gadaian penjual</div>
+    <div class="mini-c"><svg><use href="#i-folder"/></svg>Dokumentasi bank</div>
+  </div>
+
+  <div class="check mt2">
+    <h3><svg class="i"><use href="#i-list"/></svg> Checklist subsale</h3>
+    <ul>
+      <li>Harga dan semua terma tawaran direkodkan secara bertulis.</li>
+      <li>Identiti penjual dan kuasa menjual disahkan.</li>
+      <li>Carian hak milik dan sekatan berkaitan diarahkan kepada peguam.</li>
+      <li>Jumlah dan penerima deposit disahkan.</li>
+      <li>Syarat pemulangan deposit dinyatakan dengan jelas.</li>
+      <li>Bank dimaklumkan tentang harga dan butiran hartanah.</li>
+      <li>Penilaian bank dan kemungkinan jurang harga difahami.</li>
+      <li>SPA dibaca dan diterangkan oleh peguam.</li>
+      <li>Tarikh akhir, tempoh lanjutan dan akibat kelewatan difahami.</li>
+      <li>Keadaan serahan rumah dan inventori dinyatakan dalam dokumen jika berkaitan.</li>
+    </ul>
+  </div>
+
+  <div class="note info mt2"><span class="ni"><svg><use href="#i-book"/></svg></span><b>Seterusnya</b>Pembeli subsale boleh terus ke <b style="display:inline">Bab 7</b> untuk kos pembelian. Pembeli undercon, teruskan ke Bab 6.</div>
+</section>
+
+<!-- ============ BAB 6 ============ -->
+<section class="page num" id="b6" data-run="Bab 6 · Proses membeli rumah undercon">
+  <div class="chead" style="background:#7A2E17">
+    <div class="big">06</div>
+    <div class="kicker">Bab 6 · Laluan 2B</div>
+    <h1>Proses membeli rumah undercon</h1>
+    <p style="color:#F3CDBE">Rumah undercon dibeli daripada pemaju ketika pembangunan belum siap. Fahami lesen, permit, dokumen jualan, jadual bayaran, kemajuan pembinaan dan proses serahan.</p>
+    <div class="chips"><span>Semak pemaju</span><span>Dokumen jualan</span><span>Bayaran progresif</span><span>VP &amp; DLP</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-crane"/></svg></div>
+  </div>
+
+  <h2><span class="n">6.1</span>Semak pemaju dan projek</h2>
+  <p class="small">Sebelum membuat keputusan, semak maklumat pemaju dan projek melalui portal rasmi <b>TEDUH KPKT</b> serta dokumen yang diberikan.</p>
+  <div class="grid g3" style="gap:3mm">
+    <div class="card"><div class="ico fill"><svg><use href="#i-doc"/></svg></div><h4>Lesen pemajuan perumahan</h4><p class="tiny" style="margin:0">Sahkan pemaju dilesenkan untuk projek ini.</p></div>
+    <div class="card"><div class="ico fill"><svg><use href="#i-shield"/></svg></div><h4>Permit iklan &amp; jualan</h4><p class="tiny" style="margin:0">Semak permit yang berkaitan dengan projek.</p></div>
+    <div class="card"><div class="ico fill"><svg><use href="#i-search"/></svg></div><h4>Maklumat projek</h4><p class="tiny" style="margin:0">Butiran pemaju dan projek di portal rasmi.</p></div>
+  </div>
+  <div class="card cream mt" style="padding:4mm 5mm">
+    <h4 class="flex" style="gap:2mm"><svg class="i" style="color:var(--coral)"><use href="#i-chat"/></svg> Soalan untuk ditanya kepada pemaju</h4>
+    <div class="grid g2" style="gap:1mm 6mm">
+      <ul class="dots small" style="margin:0"><li>Apakah status tanah?</li><li>Projek ini fasa ke berapa?</li><li>Apakah kemudahan yang dijanjikan?</li></ul>
+      <ul class="dots small" style="margin:0"><li>Bilakah tarikh jangkaan siap?</li><li>Ada kelulusan atau sekatan yang perlu saya tahu?</li></ul>
+    </div>
+  </div>
+  <h2 class="mt"><span class="n">6.2</span>Fahami dokumen jualan</h2>
+  <p class="small">Minta dan baca dokumen berikut. Bezakan ciri yang termasuk dalam harga dengan hiasan rumah contoh atau pakej tambahan.</p>
+  <div class="docs6">
+    <div><svg><use href="#i-layers"/></svg>Pelan lantai</div>
+    <div><svg><use href="#i-list"/></svg>Spesifikasi</div>
+    <div><svg><use href="#i-cal"/></svg>Jadual pembayaran</div>
+    <div><svg><use href="#i-sofa"/></svg>Senarai kelengkapan</div>
+    <div><svg><use href="#i-pin"/></svg>Pelan lokasi</div>
+    <div><svg><use href="#i-doc"/></svg>Dokumen jualan</div>
+  </div>
+  <p class="tiny" style="margin-top:2.5mm">Pastikan <b>nama unit, keluasan, tempat letak kereta, aksesori</b> dan apa-apa <b>rebat atau insentif</b> direkodkan dengan tepat.</p>
+
+</section>
+
+<section class="page num" data-run="Bab 6 · Proses membeli rumah undercon">
+  <h2><span class="n">6.3</span>Booking dan SPA</h2>
+  <div class="bigcall">
+    <div class="bc-ico"><svg><use href="#i-lock"/></svg></div>
+    <div>
+      <div class="label" style="color:var(--amber)">Kedudukan yang dinyatakan KPKT</div>
+      <p class="bc-t">Pemaju tidak dibenarkan mengutip bayaran sebelum Perjanjian Jual Beli ditandatangani.</p>
+      <p class="tiny" style="color:#BFDADA;margin:0">Bagi pemajuan perumahan yang tertakluk kepada Akta Pemajuan Perumahan (Kawalan dan Pelesenan) 1966 dan peraturannya. Semak panduan dan kedudukan undang-undang yang terpakai kepada projek tertentu. <b style="color:#fff">Jangan membuat bayaran berdasarkan tekanan atau janji lisan.</b></p>
+    </div>
+  </div>
+
+  <h2 class="mt2"><span class="n">6.4</span>Pembayaran progresif</h2>
+  <p class="small">Bagi projek dengan jadual bayaran berperingkat, tuntutan bayaran dibuat mengikut <b>peringkat kemajuan yang ditetapkan dalam SPA</b> dan disokong oleh pengesahan yang diperlukan.</p>
+  <div class="stairs">
+    <div class="st" style="height:30%"><b>SPA</b><span>Tandatangan</span></div>
+    <div class="st" style="height:43%"><b>Asas</b><span>Kerja asas</span></div>
+    <div class="st" style="height:56%"><b>Struktur</b><span>Rangka bangunan</span></div>
+    <div class="st" style="height:68%"><b>Dinding</b><span>Dinding &amp; pendawaian</span></div>
+    <div class="st" style="height:80%"><b>Bumbung</b><span>Bumbung &amp; kemasan</span></div>
+    <div class="st last" style="height:92%"><svg class="i"><use href="#i-key"/></svg><b>VP</b><span>Serahan milikan kosong</span></div>
+  </div>
+  <p class="tiny center" style="margin-top:2mm">Contoh konsep peringkat sahaja. Bilangan peringkat, nama dan peratus sebenar mengikut jadual dalam SPA anda.</p>
+  <div class="note info"><span class="ni"><svg><use href="#i-bank"/></svg></span><b>Jika menggunakan pembiayaan</b>Fahami bagaimana bank melepaskan wang kepada pemaju dan sama ada terdapat bayaran faedah atau keuntungan semasa pembinaan.</div>
+</section>
+
+<section class="page num" data-run="Bab 6 · Proses membeli rumah undercon">
+  <h2><span class="n">6.5</span>Tempoh pembinaan dan kelewatan</h2>
+  <p class="small">TEDUH KPKT menerangkan tempoh penyiapan yang lazim ditetapkan dalam perjanjian jual beli perumahan terkawal, tertakluk kepada undang-undang, jenis perjanjian dan apa-apa kelulusan pindaan yang sah.</p>
+  <div class="months">
+    <div class="mrow2"><div class="mlab"><svg><use href="#i-home"/></svg><div><b>Bertanah</b><span>Landed</span></div></div><div class="mtrack"><div class="mfill t" style="width:66.67%"><b>24 bulan</b></div></div></div>
+    <div class="mrow2"><div class="mlab"><svg><use href="#i-building"/></svg><div><b>Bertingkat</b><span>High-rise</span></div></div><div class="mtrack"><div class="mfill c" style="width:100%"><b>36 bulan</b></div></div></div>
+    <div class="mscale"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span><span>30</span><span>36</span></div>
+  </div>
+  <p class="tiny">Semak tarikh dan terma tepat dalam SPA anda.</p>
+
+  <h2 class="mt"><span class="n">6.6</span>Vacant Possession (VP) dan DLP</h2>
+  <div class="vp">
+    <div class="vps"><span class="vpi"><svg><use href="#i-doc"/></svg></span><b>Notis VP</b><small>Semak notis, dokumen &amp; syarat serahan</small></div>
+    <div class="vps"><span class="vpi"><svg><use href="#i-search"/></svg></span><b>Periksa unit</b><small>Utiliti, akses &amp; dokumen berkaitan</small></div>
+    <div class="vps"><span class="vpi"><svg><use href="#i-key"/></svg></span><b>Terima kunci</b><small>Ikut prosedur dalam SPA</small></div>
+    <div class="vps dlp"><span class="vpi"><svg><use href="#i-tool"/></svg></span><b>DLP berjalan</b><small>Kemukakan aduan kecacatan ikut proses &amp; had masa</small></div>
+  </div>
+  <p class="small" style="margin-top:3mm"><b>Defect Liability Period (DLP)</b> ialah tempoh dalam SPA yang membolehkan pembeli mengemukakan aduan kecacatan mengikut proses dan had masa yang ditetapkan. Tempoh serta skop bergantung pada perjanjian dan peraturan yang terpakai.</p>
+
+  <div class="check">
+    <h3><svg class="i"><use href="#i-list"/></svg> Checklist undercon</h3>
+    <ul>
+      <li>Maklumat pemaju dan projek disemak melalui saluran rasmi.</li>
+      <li>Lesen pemajuan dan permit iklan serta jualan disahkan jika berkenaan.</li>
+      <li>Pelan lantai dan spesifikasi bertulis diperoleh.</li>
+      <li>Semua rebat, diskaun dan pakej tambahan direkodkan.</li>
+      <li>Status tanah, jenis hak milik dan sekatan ditanya.</li>
+      <li>SPA dibaca dan diterangkan oleh peguam.</li>
+      <li>Jadual bayaran progresif difahami.</li>
+      <li>Kos pembiayaan semasa pembinaan dianggarkan.</li>
+      <li>Tarikh siap dan terma kelewatan difahami.</li>
+      <li>Prosedur VP, pemeriksaan dan DLP diketahui.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BAB 7 ============ -->
+<section class="page num" id="b7" data-run="Bab 7 · Kos pembelian dan bajet sebenar">
+  <div class="chead">
+    <div class="big">07</div>
+    <div class="kicker">Bab 7</div>
+    <h1>Kos pembelian dan bajet sebenar</h1>
+    <p>Harga rumah bukan jumlah wang yang perlu disediakan. Ambil kira deposit, kos guaman, duti setem, penilaian, perlindungan pembiayaan, penyelenggaraan dan kos selepas menerima kunci.</p>
+    <div class="chips"><span>Kos tersembunyi</span><span>Deposit</span><span>Duti setem 2026</span><span>Lembaran kerja</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-receipt"/></svg></div>
+  </div>
+
+  <h2><span class="n">7.1</span>Senarai kos yang mungkin terlibat</h2>
+  <div class="iceberg">
+    <div class="sky">
+      <div class="tip-lbl"><span class="label" style="color:var(--coral)">Yang semua orang nampak</span><b>Harga rumah</b></div>
+    </div>
+    <svg class="ice" viewBox="0 0 600 300" preserveAspectRatio="none"><path d="M250 0 L290 -40 L330 -8 L350 0 L470 70 L520 170 L470 260 L330 300 L190 290 L90 220 L70 120 L140 50 Z" fill="#fff" opacity=".13"/></svg>
+    <svg class="ice-tip" viewBox="0 0 200 80"><path d="M10 80 L70 18 L95 30 L120 4 L190 80 Z" fill="#fff" stroke="#BFE3E5" stroke-width="2"/><path d="M70 18 L80 50 L95 30 M120 4 L118 44 L150 80" fill="none" stroke="#D9F0F0" stroke-width="2"/></svg>
+    <div class="water">
+      <div class="label" style="color:#BFE6E8;margin-bottom:2.5mm">Yang sering terlepas pandang</div>
+      <div class="ice-grid">
+        <span><svg class="i"><use href="#i-wallet"/></svg>Deposit / wang pendahuluan</span>
+        <span><svg class="i"><use href="#i-scale"/></svg>Fi guaman SPA</span>
+        <span><svg class="i"><use href="#i-scale"/></svg>Fi guaman pembiayaan</span>
+        <span><svg class="i"><use href="#i-receipt"/></svg>Duti setem pindah milik</span>
+        <span><svg class="i"><use href="#i-receipt"/></svg>Duti setem pembiayaan</span>
+        <span><svg class="i"><use href="#i-search"/></svg>Valuation fee</span>
+        <span><svg class="i"><use href="#i-folder"/></svg>Disbursement</span>
+        <span><svg class="i"><use href="#i-shield"/></svg>MRTA / MLTA / MRTT</span>
+        <span><svg class="i"><use href="#i-building"/></svg>Penyelenggaraan &amp; sinking fund</span>
+        <span><svg class="i"><use href="#i-heart"/></svg>Insurans / takaful rumah</span>
+        <span class="wide"><svg class="i"><use href="#i-sofa"/></svg>Renovasi, perabot &amp; perpindahan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 7 · Kos pembelian dan bajet sebenar">
+  <table>
+    <tr><th style="width:38%">Kos</th><th>Apa yang perlu diketahui</th></tr>
+    <tr><td><b>Deposit / wang pendahuluan</b></td><td>Jumlah dan jadual bayaran bergantung pada transaksi dan pembiayaan.</td></tr>
+    <tr><td><b>Fi guaman SPA</b></td><td>Tertakluk kepada skala fi dan peraturan yang berkuat kuasa.</td></tr>
+    <tr><td><b>Fi guaman pembiayaan</b></td><td>Bergantung pada dokumen pembiayaan dan skala fi.</td></tr>
+    <tr><td><b>Duti setem pindah milik</b></td><td>Bergantung pada nilai yang ditaksir, jenis instrumen dan pengecualian.</td></tr>
+    <tr><td><b>Duti setem pembiayaan</b></td><td>Bergantung pada amaun dan jenis dokumen serta pengecualian.</td></tr>
+    <tr><td><b>Valuation fee</b></td><td>Mungkin dikenakan bagi penilaian yang diperlukan bank.</td></tr>
+    <tr><td><b>Disbursement</b></td><td>Carian, pendaftaran, fi pejabat tanah dan perbelanjaan berkaitan.</td></tr>
+    <tr><td><b>MRTA / MLTA / MRTT</b></td><td>Pilihan atau keperluan bergantung pada produk pembiayaan.</td></tr>
+    <tr><td><b>Caj penyelenggaraan &amp; sinking fund</b></td><td>Lazimnya berkaitan hartanah strata.</td></tr>
+    <tr><td><b>Insurans / takaful rumah</b></td><td>Perlindungan bangunan atau isi rumah mengikut keperluan.</td></tr>
+    <tr><td><b>Renovasi, perabot &amp; perpindahan</b></td><td>Kos selepas pembelian yang mudah terlepas pandang.</td></tr>
+  </table>
+
+  <h2 class="mt2"><span class="n">7.2</span>Contoh deposit rumah RM300,000</h2>
+  <div class="grid" style="grid-template-columns:70mm 1fr;gap:7mm;align-items:center">
+    <div class="donut">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="46" fill="none" stroke="#00939E" stroke-width="18" pathLength="100" stroke-dasharray="89.3 10.7" stroke-dashoffset="-0.35" transform="rotate(-90 60 60)"/>
+        <circle cx="60" cy="60" r="46" fill="none" stroke="#E8623A" stroke-width="18" pathLength="100" stroke-dasharray="9.3 90.7" stroke-dashoffset="-90.35" transform="rotate(-90 60 60)"/>
+        <text x="60" y="57" text-anchor="middle" font-family="Fraunces" font-weight="900" font-size="15" fill="#0B3D45">RM300k</text>
+        <text x="60" y="70" text-anchor="middle" font-family="Jakarta" font-weight="700" font-size="6.5" fill="#4A6069">HARGA RUMAH</text>
+      </svg>
+    </div>
+    <div>
+      <div class="dl"><i style="background:var(--teal)"></i><div><div class="label">Pembiayaan contoh · 90%</div><div class="stat">RM270,000</div></div></div>
+      <div class="dl"><i style="background:var(--coral)"></i><div><div class="label">Deposit · 10%</div><div class="stat" style="color:var(--coral)">RM30,000</div></div></div>
+      <p class="tiny" style="margin-top:3mm">Andaian margin 90% semata-mata untuk menunjukkan konsep. <b>Bukan tawaran bank.</b> Deposit sebenar, margin pembiayaan, kos transaksi dan kelayakan bergantung pada profil pembeli, hartanah, polisi bank serta terma kontrak. Ingat: deposit <b>belum termasuk</b> kos lain di 7.1.</p>
+    </div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 7 · Kos pembelian dan bajet sebenar">
+  <h2><span class="n">7.3</span>Duti setem rumah pertama — nota edisi 2026</h2>
+  <p class="small">Untuk <b>surat cara pindah milik</b> dan <b>perjanjian pinjaman</b> bagi pembelian rumah kediaman pertama oleh warganegara Malaysia, tertakluk kepada syarat undang-undang dan kelayakan.</p>
+
+  <div class="sd">
+    <div class="sd-h"><span class="pill g"><svg class="i"><use href="#i-check"/></svg> Berkuat kuasa</span><b>Pengecualian semasa (dilanjutkan)</b><span class="sd-d">SPA ditandatangani 1 Jan 2026 – 31 Dis 2027</span></div>
+    <div class="sdbar">
+      <div class="z t" style="width:66.67%">Pengecualian <b>100%</b> · rumah sehingga RM500,000</div>
+      <div class="z n" style="width:33.33%">Di luar had pengecualian ini</div>
+    </div>
+  </div>
+
+  <div class="sd pend">
+    <div class="sd-h"><span class="pill a"><svg class="i"><use href="#i-hour"/></svg> Menunggu pewartaan</span><b>Cadangan Belanjawan 2027 (peluasan)</b><span class="sd-d">SPA 1 Jan 2027 – 31 Dis 2030 · rumah sehingga RM750,000</span></div>
+    <div class="sdbar">
+      <div class="z t" style="width:66.67%"><b>100%</b> bagi RM500,000 pertama</div>
+      <div class="z a" style="width:33.33%"><b>50%</b> bagi baki nilai</div>
+    </div>
+  </div>
+  <div class="sdscale"><span>RM0</span><span>RM250k</span><span>RM500k</span><span>RM750k</span></div>
+
+  <div class="note warn" style="margin-top:4mm"><span class="ni"><svg><use href="#i-warn"/></svg></span><b>Jangan anggap cadangan 2027 sudah berkuat kuasa</b>Pada 3 Disember 2026, LHDN dilaporkan memaklumkan perintah berkaitan masih dalam proses untuk diwartakan. Tunggu sehingga perintah rasmi diterbitkan dan syaratnya disahkan.</div>
+
+  <div class="label" style="margin:1mm 0 2mm">Kelayakan boleh bergantung pada</div>
+  <div class="flex" style="gap:2mm;flex-wrap:wrap">
+    <span class="chip sm">Definisi "rumah kediaman pertama"</span><span class="chip sm">Kewarganegaraan</span><span class="chip sm">Sejarah pemilikan (termasuk pusaka / hadiah)</span><span class="chip sm">Nilai hartanah</span><span class="chip sm">Dokumen pengisytiharan</span>
+  </div>
+  <p class="tiny" style="margin-top:2.5mm">Minta peguam atau LHDN mengesahkan kelayakan bagi transaksi anda.</p>
+
+  <h2 class="mt"><span class="n">7.4</span>Kos selepas dapat kunci</h2>
+  <div class="grid g4" style="gap:2mm">
+    <div class="mini-c"><svg><use href="#i-bolt"/></svg>Deposit / sambungan utiliti</div>
+    <div class="mini-c"><svg><use href="#i-lock"/></svg>Tukar kunci &amp; keselamatan</div>
+    <div class="mini-c"><svg><use href="#i-sofa"/></svg>Perabot, langsir, lampu, kipas</div>
+    <div class="mini-c"><svg><use href="#i-tool"/></svg>Renovasi &amp; pemasangan</div>
+    <div class="mini-c"><svg><use href="#i-building"/></svg>Penyelenggaraan &amp; sinking fund</div>
+    <div class="mini-c"><svg><use href="#i-receipt"/></svg>Cukai taksiran &amp; cukai tanah</div>
+    <div class="mini-c"><svg><use href="#i-shield"/></svg>Insurans / takaful rumah</div>
+    <div class="mini-c"><svg><use href="#i-tool"/></svg>Pembaikan kecil</div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 7 · Kos pembelian dan bajet sebenar">
+  <div class="label" style="color:var(--coral)">Lembaran kerja · Isi sendiri</div>
+  <h2 style="font-size:22pt;margin:1mm 0 2mm">Bajet pembelian saya</h2>
+  <p class="small">Dapatkan angka bertulis daripada bank, peguam dan pihak berkaitan, kemudian isi ruangan di bawah. Jumlah akhir ialah wang tunai yang perlu anda sediakan — bukan sekadar deposit.</p>
+  <table class="fill ws">
+    <tr><th>Butiran</th><th style="text-align:right">Anggaran anda</th></tr>
+    <tr><td>Harga rumah</td><td class="r">RM</td></tr>
+    <tr><td>Deposit / wang pendahuluan</td><td class="r">RM</td></tr>
+    <tr><td>Fi guaman SPA</td><td class="r">RM</td></tr>
+    <tr><td>Fi guaman pembiayaan</td><td class="r">RM</td></tr>
+    <tr><td>Duti setem</td><td class="r">RM</td></tr>
+    <tr><td>Valuation dan disbursement</td><td class="r">RM</td></tr>
+    <tr><td>Perlindungan pembiayaan</td><td class="r">RM</td></tr>
+    <tr><td>Renovasi dan perabot</td><td class="r">RM</td></tr>
+    <tr><td>Kos pindah masuk</td><td class="r">RM</td></tr>
+    <tr><td>Dana kecemasan selepas pembelian</td><td class="r">RM</td></tr>
+    <tr class="tot"><td>JUMLAH WANG DIPERLUKAN</td><td class="r">RM</td></tr>
+  </table>
+  <div class="note tip mt"><span class="ni"><svg><use href="#i-bulb"/></svg></span><b>Petua mengisi</b>Harga rumah ialah rujukan sahaja. Jumlah wang diperlukan = semua baris kecuali harga rumah (kerana selebihnya dibiayai bank). Jika penilaian bank lebih rendah, tambah jurang harga ke dalam deposit — lihat 5.3.</div>
+</section>
+
+<!-- ============ BAB 8 ============ -->
+<section class="page num" id="b8" data-run="Bab 8 · Dokumen, peguam dan urusan pindah milik">
+  <div class="chead">
+    <div class="big">08</div>
+    <div class="kicker">Bab 8</div>
+    <h1>Dokumen, peguam dan urusan pindah milik</h1>
+    <p>Dokumen yang lengkap membantu proses berjalan lebih teratur. Peguam hartanah mengurus dokumen undang-undang dan menasihati tentang hak serta tanggungjawab pihak dalam transaksi.</p>
+    <div class="chips"><span>Dokumen pembeli</span><span>Peranan peguam</span><span>Fi guaman</span><span>Soalan penting</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-folder"/></svg></div>
+  </div>
+
+  <h2><span class="n">8.1</span>Dokumen pembeli</h2>
+  <div class="docgrid">
+    <div><svg><use href="#i-id"/></svg><span>Salinan kad pengenalan / pasport</span></div>
+    <div><svg><use href="#i-receipt"/></svg><span>Slip gaji terkini / bukti pendapatan</span></div>
+    <div><svg><use href="#i-bank"/></svg><span>Penyata bank</span></div>
+    <div><svg><use href="#i-piggy"/></svg><span>Penyata KWSP jika diminta</span></div>
+    <div><svg><use href="#i-doc"/></svg><span>Borang EA / dokumen cukai</span></div>
+    <div><svg><use href="#i-building"/></svg><span>Dokumen perniagaan (bekerja sendiri)</span></div>
+    <div><svg><use href="#i-list"/></svg><span>Maklumat komitmen hutang</span></div>
+    <div><svg><use href="#i-users"/></svg><span>Dokumen pasangan / pemohon bersama</span></div>
+  </div>
+
+  <h2 class="mt"><span class="n">8.2</span>Peranan peguam</h2>
+  <div class="hub2">
+    <div class="hc"><svg><use href="#i-scale"/></svg><b>Peguam<br>conveyancing</b></div>
+    <div class="sp s1"><b>SPA</b>Sedia atau semak SPA &amp; dokumen pindah milik</div>
+    <div class="sp s2"><b>Carian</b>Buat carian &amp; nasihat sekatan serta syarat</div>
+    <div class="sp s3"><b>Kebenaran</b>Urus kebenaran yang diperlukan</div>
+    <div class="sp s4"><b>Bank</b>Berhubung dengan bank pembiaya</div>
+    <div class="sp s5"><b>Bayaran</b>Selaras pembayaran transaksi</div>
+    <div class="sp s6"><b>Pendaftaran</b>Selaras pendaftaran hak milik</div>
+  </div>
+  <p class="tiny center" style="margin-top:2mm">Fahami siapa yang mewakili kepentingan anda dan skop pelantikan peguam.</p>
+</section>
+
+<section class="page num" data-run="Bab 8 · Dokumen, peguam dan urusan pindah milik">
+  <h2><span class="n">8.3</span>Fi guaman dan sebut harga</h2>
+  <p class="small">Fi guaman transaksi hartanah di Semenanjung Malaysia tertakluk kepada <b>Solicitors' Remuneration Order 2023</b> dan peraturan berkaitan. Jangan gunakan satu kadar umum untuk semua transaksi. Minta sebut harga bertulis yang <b>memisahkan</b>:</p>
+  <div class="quote">
+    <div class="q t"><b>Fi profesional</b><span>Ikut skala fi</span></div>
+    <div class="q a"><b>Cukai perkhidmatan</b><span>Jika terpakai</span></div>
+    <div class="q c"><b>Disbursement</b><span>Carian, pendaftaran dll.</span></div>
+    <div class="q n"><b>Kos pihak ketiga</b><span>Bayaran kepada pihak lain</span></div>
+  </div>
+  <p class="tiny" style="margin-top:1.5mm">Infografik konsep — saiz bahagian bukan berskala.</p>
+
+  <h2 class="mt"><span class="n">8.4</span>Soalan yang wajar ditanya kepada peguam</h2>
+  <div class="qs">
+    <div><span>?</span>Adakah hartanah mempunyai hak milik individu atau strata?</div>
+    <div><span>?</span>Adakah kebenaran pindah milik diperlukan?</div>
+    <div><span>?</span>Adakah terdapat sekatan, kaveat atau gadaian?</div>
+    <div><span>?</span>Apakah tarikh akhir SPA dan tempoh penyempurnaan?</div>
+    <div><span>?</span>Apakah kos yang termasuk dan tidak termasuk dalam sebut harga?</div>
+    <div><span>?</span>Apakah keadaan yang boleh menyebabkan kelewatan?</div>
+    <div><span>?</span>Bagaimana deposit dan wang transaksi akan dipegang serta dibayar?</div>
+    <div><span>?</span>Apakah dokumen yang perlu saya tandatangani dan apakah kesannya?</div>
+  </div>
+
+  <div class="check mt">
+    <h3><svg class="i"><use href="#i-list"/></svg> Checklist dokumen</h3>
+    <ul>
+      <li>Kad pengenalan atau dokumen pengenalan disediakan.</li>
+      <li>Dokumen pendapatan lengkap.</li>
+      <li>Penyata bank dan dokumen sokongan tersedia.</li>
+      <li>Maklumat komitmen kewangan tepat.</li>
+      <li>Sebut harga peguam diterima dan difahami.</li>
+      <li>Skop pelantikan peguam jelas.</li>
+      <li>Semua dokumen penting disimpan dalam satu folder.</li>
+      <li>Salinan dokumen yang ditandatangani diperoleh.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BAB 9 ============ -->
+<section class="page num" id="b9" data-run="Bab 9 · Serahan kunci, defect dan selepas pembelian">
+  <div class="chead">
+    <div class="big">09</div>
+    <div class="kicker">Bab 9</div>
+    <h1>Serahan kunci, defect dan selepas pembelian</h1>
+    <p>Menerima kunci bukan bermaksud semua tanggungjawab selesai. Semak keadaan rumah, rekod bacaan meter, fahami tanggungjawab pemilik dan simpan dokumen transaksi.</p>
+    <div class="chips"><span>Serahan subsale</span><span>VP undercon</span><span>Rekod defect</span><span>Selepas kunci</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-key"/></svg></div>
+  </div>
+
+  <div class="grid g2" style="gap:5mm">
+    <div class="hand t">
+      <div class="hand-h"><svg><use href="#i-home"/></svg><div><span class="label">9.1</span><h3>Rumah subsale</h3></div></div>
+      <p class="tiny">Keadaan serahan bergantung pada SPA dan persetujuan pihak. Semak:</p>
+      <ul class="ticks">
+        <li>Rumah perlu diserahkan kosong atau tidak</li>
+        <li>Penyewa masih menduduki rumah atau tidak</li>
+        <li>Kelengkapan yang termasuk dalam jualan</li>
+        <li>Keadaan yang dipersetujui</li>
+        <li>Ambil gambar / video semasa menerima milikan</li>
+      </ul>
+      <div class="hand-f"><svg class="i"><use href="#i-warn"/></svg> Ada perbezaan ketara daripada persetujuan bertulis? <b>Hubungi peguam</b> sebelum mengesahkan penerimaan tanpa bantahan.</div>
+    </div>
+    <div class="hand c">
+      <div class="hand-h"><svg><use href="#i-crane"/></svg><div><span class="label">9.2</span><h3>Rumah undercon</h3></div></div>
+      <p class="tiny">Ikut prosedur notis VP dan pemeriksaan yang ditetapkan dalam SPA. Periksa unit secara sistematik:</p>
+      <ul class="ticks">
+        <li>Catat lokasi dan jenis kecacatan</li>
+        <li>Ambil gambar yang jelas</li>
+        <li>Simpan salinan borang aduan</li>
+        <li>Simpan bukti penghantaran</li>
+        <li>Ikut tempoh serta kaedah notis yang ditetapkan</li>
+      </ul>
+      <div class="hand-f"><svg class="i"><use href="#i-warn"/></svg> Jangan anggap setiap kerosakan dilindungi tanpa had — <b>rujuk SPA</b> dan peraturan berkaitan.</div>
+    </div>
+  </div>
+  <h2 class="mt"><span class="n">9.3</span>Cara merekod defect · 7 langkah</h2>
+  <ol class="steps coral two">
+      <li>Mulakan dari <b>pintu masuk</b> dan periksa satu ruang pada satu masa.</li>
+      <li>Ambil <b>gambar keseluruhan ruang</b> dan gambar dekat kecacatan.</li>
+      <li>Catat <b>lokasi tepat</b>, contohnya bilik tidur utama, dinding sebelah tingkap.</li>
+      <li>Terangkan masalah <b>secara khusus</b>, contohnya jubin retak atau paip menitis.</li>
+      <li>Masukkan <b>tarikh</b> dan <b>nombor unit</b>.</li>
+      <li>Serahkan aduan mengikut <b>saluran rasmi</b> yang ditetapkan.</li>
+      <li>Simpan <b>bukti penerimaan</b>, nombor rujukan dan komunikasi susulan.</li>
+    </ol>
+</section>
+
+<section class="page num" data-run="Bab 9 · Serahan kunci, defect dan selepas pembelian">
+  <h2><span class="n">Contoh</span>Rekod defect yang baik</h2>
+  <div class="grid" style="grid-template-columns:1fr 78mm;gap:7mm;align-items:center">
+    <div>
+      <p>Rekod yang jelas memudahkan pemaju atau pihak berkaitan memahami aduan anda dan mengurangkan pertikaian. Setiap rekod sepatutnya menjawab: <b>di mana, apa, bila</b> dan <b>bukti apa</b>.</p>
+      <div class="grid g2" style="gap:2mm"><div class="chip"><svg class="i"><use href="#i-pin"/></svg> Di mana</div><div class="chip"><svg class="i"><use href="#i-search"/></svg> Apa masalahnya</div><div class="chip"><svg class="i"><use href="#i-cal"/></svg> Bila diadukan</div><div class="chip"><svg class="i"><use href="#i-camera"/></svg> Bukti gambar</div></div>
+      <p class="tiny" style="margin-top:3mm">Gunakan Borang rekod defect (Bonus 4) di hujung buku.</p>
+    </div>
+    <div class="dcard">
+      <div class="dc-photo">
+        <svg viewBox="0 0 200 130"><rect width="200" height="130" fill="#EDE4D6"/><rect x="120" y="14" width="60" height="50" fill="#CFE6E8" stroke="#8AA0A6" stroke-width="3"/><path d="M150 14v50M120 39h60" stroke="#8AA0A6" stroke-width="2"/><path d="M70 20 l-6 14 l8 8 l-9 18 l6 10 l-5 16" fill="none" stroke="#7A5A41" stroke-width="2.5"/><circle cx="68" cy="55" r="28" fill="none" stroke="#E8623A" stroke-width="3" stroke-dasharray="6 4"/><rect y="104" width="200" height="26" fill="#D7CBB8"/></svg>
+        <span class="dc-tag"><svg class="i"><use href="#i-camera"/></svg> Gambar dekat</span>
+      </div>
+      <div class="dc-body">
+        <div class="label" style="color:var(--coral)">Contoh rekod yang baik</div>
+        <dl>
+          <dt>Unit</dt><dd>No. unit anda</dd>
+          <dt>Ruang</dt><dd>Bilik tidur utama</dd>
+          <dt>Lokasi</dt><dd>Dinding sebelah tingkap</dd>
+          <dt>Kecacatan</dt><dd>Rekahan pada dinding</dd>
+          <dt>Tarikh</dt><dd>Tarikh pemeriksaan</dd>
+          <dt>Rujukan</dt><dd>No. aduan rasmi</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="mt"><span class="n">9.4</span>Selepas menerima kunci</h2>
+  <div class="check">
+    <ul>
+      <li>Semua set kunci, kad akses dan alat kawalan diterima mengikut persetujuan.</li>
+      <li>Gambar dan video keadaan rumah disimpan.</li>
+      <li>Bacaan meter air dan elektrik direkodkan.</li>
+      <li>Pertukaran akaun utiliti diuruskan.</li>
+      <li>Insurans atau takaful rumah disemak.</li>
+      <li>Maklumat pengurusan bangunan diperoleh jika strata.</li>
+      <li>Caj penyelenggaraan dan sinking fund difahami.</li>
+      <li>Tarikh akhir dan prosedur aduan defect disimpan.</li>
+      <li>Dokumen SPA, pinjaman dan serahan disimpan dengan selamat.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BAB 10 ============ -->
+<section class="page num" id="b10" data-run="Bab 10 · Kesilapan lazim dan pelan tindakan">
+  <div class="chead">
+    <div class="big">10</div>
+    <div class="kicker">Bab 10</div>
+    <h1>Kesilapan lazim dan pelan tindakan</h1>
+    <p>Pembelian rumah yang baik bukan sekadar berjaya mendapatkan pinjaman. Ia bermaksud anda memahami komitmen, risiko, dokumen dan keadaan hartanah sebelum membuat keputusan.</p>
+    <div class="chips"><span>10 kesilapan</span><span>Pelan 30 hari</span><span>5 soalan akhir</span></div>
+    <div class="art"><svg viewBox="0 0 24 24"><use href="#i-warn"/></svg></div>
+  </div>
+
+  <h2><span class="n">10.1</span>Sepuluh kesilapan yang perlu dielakkan</h2>
+  <div class="mist">
+    <div><i>01</i><p>Membeli berdasarkan <b>jumlah pinjaman maksimum</b>, bukan kemampuan sebenar.</p></div>
+    <div><i>02</i><p>Tidak menyediakan wang untuk <b>kos sampingan dan kecemasan</b>.</p></div>
+    <div><i>03</i><p>Membayar <b>booking</b> tanpa memahami syarat bertulis.</p></div>
+    <div><i>04</i><p>Tidak mengesahkan <b>penerima dan akaun pembayaran</b>.</p></div>
+    <div><i>05</i><p>Tidak membaca <b>SPA atau dokumen pembiayaan</b>.</p></div>
+    <div><i>06</i><p>Tidak membuat semakan <b>hak milik dan sekatan</b>.</p></div>
+    <div><i>07</i><p>Tidak memeriksa rumah <b>subsale</b> dengan teliti.</p></div>
+    <div><i>08</i><p>Tidak membandingkan <b>rumah contoh</b> dengan spesifikasi undercon.</p></div>
+    <div><i>09</i><p>Menganggap semua <b>rebat, pengecualian dan promosi</b> terpakai secara automatik.</p></div>
+    <div><i>10</i><p>Tidak menyimpan <b>rekod pembayaran, dokumen dan aduan</b>.</p></div>
+  </div>
+</section>
+
+<section class="page num" data-run="Bab 10 · Kesilapan lazim dan pelan tindakan">
+  <h2><span class="n">10.2</span>Pelan tindakan 30 hari sebelum membuat tawaran</h2>
+  <div class="plan">
+    <div class="wk"><div class="wn"><span>Minggu</span>1</div><svg><use href="#i-wallet"/></svg><b>Kewangan</b><p>Semak pendapatan, komitmen, laporan kredit dan simpanan.</p></div>
+    <div class="wk"><div class="wn"><span>Minggu</span>2</div><svg><use href="#i-pin"/></svg><b>Sasaran</b><p>Tetapkan bajet, lokasi dan kriteria rumah.</p></div>
+    <div class="wk"><div class="wn"><span>Minggu</span>3</div><svg><use href="#i-search"/></svg><b>Lapangan</b><p>Bandingkan hartanah, buat viewing dan semak projek atau penjual.</p></div>
+    <div class="wk last"><div class="wn"><span>Minggu</span>4</div><svg><use href="#i-scale"/></svg><b>Pengesahan</b><p>Dapatkan semakan pembiayaan, anggaran kos dan nasihat peguam sebelum komitmen.</p></div>
+  </div>
+  <div class="plan-bar"><span>Hari 1</span><span>Hari 7</span><span>Hari 14</span><span>Hari 21</span><span>Hari 30 · Sedia buat tawaran</span></div>
+
+  <h2 class="mt2"><span class="n">10.3</span>Lima soalan sebelum berkata "saya setuju"</h2>
+  <div class="five">
+    <div class="five-h"><svg><use href="#i-pen"/></svg><div><div class="label" style="color:var(--amber)">Ujian terakhir</div><b>Jika ada satu jawapan "tidak pasti", berhenti dan semak semula.</b></div></div>
+    <ol>
+      <li><span>1</span>Adakah saya mampu membayar ansuran dan kos pemilikan dalam jangka panjang?<em>☐ Ya</em></li>
+      <li><span>2</span>Adakah saya sudah memahami keadaan rumah atau spesifikasi projek?<em>☐ Ya</em></li>
+      <li><span>3</span>Adakah saya telah menyemak status hartanah dan pihak yang menjual?<em>☐ Ya</em></li>
+      <li><span>4</span>Adakah saya faham deposit, SPA, pembiayaan dan risiko jika transaksi gagal?<em>☐ Ya</em></li>
+      <li><span>5</span>Adakah saya mempunyai wang tunai dan dana kecemasan yang mencukupi?<em>☐ Ya</em></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ BONUS ============ -->
+<section class="page num" id="bonus" data-run="Bonus · Checklist boleh guna">
+  <div class="bonus-h">
+    <div class="label" style="color:var(--deep)">Bonus 1 daripada 5</div>
+    <h1>Checklist ringkas pembeli rumah</h1>
+    <p>Gunakan halaman ini sebagai senarai semak keseluruhan. Tandakan setiap perkara apabila selesai.</p>
+  </div>
+  <div class="bigcheck">
+    <div class="bcg"><span class="pill t">Sebelum mencari</span>
+      <ul><li>Saya telah menetapkan tujuan pembelian.</li><li>Saya telah menetapkan had harga dan ansuran.</li><li>Saya telah menyemak CCRIS dan dokumen kewangan.</li><li>Saya telah membuat semakan awal pembiayaan.</li></ul></div>
+    <div class="bcg"><span class="pill c">Semasa memilih</span>
+      <ul><li>Saya telah membandingkan beberapa rumah.</li><li>Saya telah membuat pemeriksaan atau semakan projek.</li><li>Saya telah menyemak status hartanah dan pemaju.</li><li>Saya telah memahami deposit dan syarat pembayaran.</li></ul></div>
+    <div class="bcg"><span class="pill a">Sebelum &amp; selepas tandatangan</span>
+      <ul><li>Saya telah melantik atau mendapatkan nasihat peguam.</li><li>Saya telah memahami SPA dan dokumen pembiayaan.</li><li>Saya telah mengira semua kos pembelian.</li><li>Saya telah menyediakan dana selepas pembelian.</li><li>Saya telah memahami proses serahan kunci dan defect.</li></ul></div>
+  </div>
+  <div class="progress"><span>Kemajuan saya:</span><div>
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div><span>/ 13</span></div>
+</section>
+
+<section class="page num" data-run="Bonus · Borang rekod viewing">
+  <div class="bonus-h">
+    <div class="label" style="color:var(--deep)">Bonus 2 daripada 5</div>
+    <h1>Borang rekod viewing</h1>
+    <p>Cetak satu salinan bagi setiap rumah yang dilawati.</p>
+  </div>
+  <table class="fill form">
+    <tr><th>Maklumat</th><th>Catatan</th></tr>
+    <tr><td>Tarikh viewing</td><td></td></tr>
+    <tr><td>Alamat / nama projek</td><td></td></tr>
+    <tr><td>Jenis hartanah</td><td></td></tr>
+    <tr><td>Harga diminta</td><td></td></tr>
+    <tr><td>Keluasan / bilik</td><td></td></tr>
+    <tr><td>Status pegangan / hak milik</td><td></td></tr>
+    <tr><td>Keadaan fizikal</td><td></td></tr>
+    <tr><td>Kawasan dan akses</td><td></td></tr>
+    <tr><td>Isu yang ditemui</td><td></td></tr>
+    <tr><td>Anggaran kos pembaikan</td><td></td></tr>
+    <tr><td>Soalan untuk ejen / pemilik</td><td></td></tr>
+    <tr><td>Keputusan / tindakan susulan</td><td></td></tr>
+  </table>
+</section>
+
+<section class="page num" data-run="Bonus · Rekod kos pembelian">
+  <div class="bonus-h">
+    <div class="label" style="color:var(--deep)">Bonus 3 daripada 5</div>
+    <h1>Rekod kos pembelian</h1>
+    <p>Bandingkan anggaran awal dengan kos sebenar yang dibayar. Simpan resit bagi setiap baris.</p>
+  </div>
+  <table class="fill form3">
+    <tr><th>Perkara</th><th>Anggaran</th><th>Kos sebenar</th></tr>
+    <tr><td>Deposit</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Fi guaman SPA</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Fi guaman pembiayaan</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Duti setem</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Valuation</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Disbursement</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Perlindungan pembiayaan</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Renovasi</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Perabot</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Pindah masuk</td><td>RM</td><td>RM</td></tr>
+    <tr><td>Lain-lain</td><td>RM</td><td>RM</td></tr>
+    <tr class="tot"><td>Jumlah</td><td>RM</td><td>RM</td></tr>
+  </table>
+</section>
+
+<section class="page num" data-run="Bonus · Rekod defect & dokumen">
+  <div class="bonus-h">
+    <div class="label" style="color:var(--deep)">Bonus 4 daripada 5</div>
+    <h1>Borang rekod defect</h1>
+    <p>Gunakan bersama langkah dalam 9.3. Lampirkan gambar mengikut nombor.</p>
+  </div>
+  <table class="fill form5">
+    <tr><th style="width:9%">No.</th><th style="width:24%">Ruang / lokasi</th><th>Kecacatan</th><th style="width:17%">Tarikh aduan</th><th style="width:15%">Status</th></tr>
+    <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>7</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>8</td><td></td><td></td><td></td><td></td></tr>
+  </table>
+
+  <div class="bonus-h mt2" style="margin-top:7mm">
+    <div class="label" style="color:var(--deep)">Bonus 5 daripada 5</div>
+    <h1 style="font-size:19pt">Senarai dokumen untuk disimpan</h1>
+  </div>
+  <div class="check" style="border-left-color:var(--teal)">
+    <ul>
+      <li>Dokumen tawaran atau booking.</li>
+      <li>Resit dan bukti pembayaran.</li>
+      <li>Salinan SPA dan semua lampiran.</li>
+      <li>Surat tawaran pembiayaan.</li>
+      <li>Perjanjian pembiayaan.</li>
+      <li>Dokumen pindah milik atau penyerahhakan.</li>
+      <li>Resit fi, duti dan disbursement.</li>
+      <li>Surat kebenaran atau kelulusan jika berkaitan.</li>
+      <li>Notis VP dan borang serahan kunci.</li>
+      <li>Rekod aduan defect dan maklum balas.</li>
+      <li>Dokumen utiliti, pengurusan dan insurans.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PENUTUP ============ -->
+<section class="page closing" id="ref">
+  <div class="cl-in">
+    <div class="label" style="color:var(--amber)">Penutup</div>
+    <h1>Rumah yang baik bukan sekadar rumah yang berjaya dibeli.</h1>
+    <p class="cl-lead">Tetapi rumah yang <em>mampu dimiliki</em> dan sesuai dengan kehidupan anda.</p>
+    <div class="cl-body">
+      <p>Membeli rumah pertama ialah satu perjalanan besar. Anda tidak perlu mengetahui semua istilah hartanah pada hari pertama, tetapi anda perlu tahu soalan yang betul untuk ditanya, dokumen yang perlu diperiksa dan kos yang perlu disediakan.</p>
+      <p>Ambil masa untuk membuat perbandingan. Jangan terburu-buru kerana tekanan jualan atau takut terlepas peluang. Dapatkan pengesahan bertulis, baca dokumen sebelum menandatangani dan minta bantuan profesional apabila sesuatu perkara tidak jelas.</p>
+      <p>Semoga panduan ini membantu anda membuat keputusan yang lebih teratur, yakin dan bertanggungjawab.</p>
+    </div>
+    <div class="cl-rules">
+      <div><svg><use href="#i-clock"/></svg>Ambil masa</div>
+      <div><svg><use href="#i-pen"/></svg>Minta bertulis</div>
+      <div><svg><use href="#i-book"/></svg>Baca dahulu</div>
+      <div><svg><use href="#i-users"/></svg>Tanya profesional</div>
+    </div>
+  </div>
+  <svg class="cl-art" viewBox="0 0 300 120"><path d="M0 120 L0 80 L40 50 L80 80 L80 120Z M90 120 L90 70 L140 30 L190 70 L190 120Z M200 120 L200 85 L240 55 L280 85 L280 120Z" fill="#fff" opacity=".06"/><rect x="128" y="88" width="24" height="32" fill="#F4B740" opacity=".9"/></svg>
+</section>
+
+<section class="page num" data-run="Rujukan rasmi">
+  <div class="label" style="color:var(--coral)">Untuk semakan lanjut</div>
+  <h2 style="font-size:24pt;margin:1mm 0 5mm">Rujukan rasmi</h2>
+  <div class="refs">
+    <div class="rf"><div class="rf-i"><svg><use href="#i-building"/></svg></div><div><b>TEDUH — Jabatan Perumahan Negara, KPKT</b><span class="url">https://teduh.kpkt.gov.my/soalan-lazim</span><p>Maklumat pemaju, projek, perjanjian jual beli dan tempoh pembinaan.</p></div></div>
+    <div class="rf"><div class="rf-i"><svg><use href="#i-bank"/></svg></div><div><b>Bank Negara Malaysia — CCRIS</b><span class="url">https://www.bnm.gov.my/ccris</span><p>Penerangan laporan CCRIS dan akses eCCRIS.</p></div></div>
+    <div class="rf"><div class="rf-i"><svg><use href="#i-receipt"/></svg></div><div><b>Kementerian Kewangan — Langkah Cukai Belanjawan 2026</b><span class="url">https://belanjawan.mof.gov.my/pdf/belanjawan2026/ucapan/tax-measures.pdf</span><p>Pengecualian duti setem rumah pertama bagi tempoh yang dinyatakan.</p></div></div>
+    <div class="rf"><div class="rf-i"><svg><use href="#i-receipt"/></svg></div><div><b>Kementerian Kewangan — Langkah Cukai Belanjawan 2027</b><span class="url">https://live-fd.investmalaysia.gov.my/media/xwljytji/ministry-of-finance-budget-2027-tax-measures.pdf</span><p>Pengumuman cadangan peluasan pengecualian duti setem; semak status pewartaan.</p></div></div>
+    <div class="rf"><div class="rf-i"><svg><use href="#i-scale"/></svg></div><div><b>Malaysian Bar — Solicitors' Remuneration Order 2023</b><span class="url">https://www.malaysianbar.org.my/article/members/laws-bc-rulings-and-practice-directions/other-laws/solicitors-remuneration-order-2023/sro-2023</span><p>Rujukan skala fi guaman.</p></div></div>
+    <div class="rf"><div class="rf-i"><svg><use href="#i-doc"/></svg></div><div><b>LHDN — Portal rasmi</b><span class="url">https://www.hasil.gov.my/</span><p>Semakan duti setem, pengecualian dan panduan semasa.</p></div></div>
+  </div>
+
+  <div class="note info mt2"><span class="ni"><svg><use href="#i-cal"/></svg></span><b>Nota kemas kini</b>Edisi ini disediakan pada Disember 2026. Sebelum penerbitan komersial, semak semula semua kadar, fi, insentif, perintah pewartaan, undang-undang dan pautan. Kemas kini edisi apabila terdapat perubahan rasmi. Bagi pembelian di Sabah atau Sarawak, dapatkan semakan khusus kerana undang-undang tanah dan proses setempat berbeza.</div>
+</section>
+
+<!-- ============ BACK COVER ============ -->
+<section class="page cover back">
+  <div class="bk-in">
+    <span class="cv-flag">MALAYSIA EDITION</span>
+    <h1 class="cv-title" style="font-size:40pt;margin:9mm 0 5mm">First Home <em>Buyer</em></h1>
+    <p class="bk-lead">Daripada persediaan kewangan hingga menerima kunci — panduan langkah demi langkah untuk pembeli rumah subsale dan undercon di Malaysia.</p>
+    <div class="bk-list">
+      <div><svg><use href="#i-check"/></svg>Kira kemampuan sebenar, bukan sekadar kelulusan bank</div>
+      <div><svg><use href="#i-check"/></svg>Elak perangkap deposit dan bayaran kepada akaun tidak sah</div>
+      <div><svg><use href="#i-check"/></svg>Fahami SPA, penilaian bank, duti setem dan kos tersembunyi</div>
+      <div><svg><use href="#i-check"/></svg>Periksa rumah, rekod defect dan simpan dokumen dengan betul</div>
+      <div><svg><use href="#i-check"/></svg>5 borang bonus sedia cetak</div>
+    </div>
+  </div>
+  <svg class="cl-art" viewBox="0 0 300 120"><path d="M0 120 L0 80 L40 50 L80 80 L80 120Z M90 120 L90 70 L140 30 L190 70 L190 120Z M200 120 L200 85 L240 55 L280 85 L280 120Z" fill="#fff" opacity=".06"/><rect x="128" y="88" width="24" height="32" fill="#F4B740" opacity=".9"/></svg>
+  <div class="cv-foot" style="bottom:52mm">Edisi Semakan · Disember 2026 · Maklumat umum, bukan nasihat profesional.</div>
+</section>
+
+<script>
+// Fill table-of-contents page numbers from the actual page positions.
+const pages=[...document.querySelectorAll('.page')];
+document.querySelectorAll('.toc a').forEach(a=>{
+  const t=document.getElementById(a.dataset.ref); if(!t) return;
+  const p=t.closest('.page'); a.querySelector('.tp').textContent=pages.indexOf(p)+1;
+});
+</script>
+</body></html>
