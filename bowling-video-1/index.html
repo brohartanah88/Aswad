@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait" data-composition-variables='[{"id": "team", "type": "string", "label": "Nama pasukan", "default": "PEHAM"}, {"id": "jersey", "type": "string", "label": "No. jersi", "default": "#26"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "League Gothic"; src: url("fonts/league-gothic.woff2") format("woff2"); }
+      @font-face { font-family: "Montserrat"; src: url("fonts/montserrat.woff2") format("woff2"); font-weight: 100 900; }
+      :root { --ground: #06211F; --teal: #0D4F4C; --ink: #ffffff; --amber: #F4A62A; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "Montserrat", sans-serif; color: var(--ink); }
+
+      /* layer 1: blurred fill behind the 4:3 band */
+      #bg { position: absolute; inset: 0; z-index: 1; }
+      #bg video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+
+      /* layer 2: the 4:3 footage band (960x720 -> 1080x810, no crop) */
+      #band { position: absolute; left: 0; top: 610px; width: 1080px; height: 810px; overflow: hidden; z-index: 2;
+        box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+      #band-in { position: absolute; inset: 0; transform-origin: 616px 470px; }
+      #band video { position: absolute; left: 0; top: 0; width: 1080px; height: 810px; object-fit: cover; }
+
+      /* layer 3: full-bleed photo montage */
+      .cam { position: absolute; inset: 0; overflow: hidden; z-index: 3; }
+      .cam img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+
+      /* layer 4: type */
+      .scrim-t { position: absolute; left: 0; right: 0; top: 0; height: 900px; z-index: 4;
+        background: linear-gradient(to bottom, rgba(4,22,20,.78) 0%, rgba(4,22,20,.45) 50%, rgba(4,22,20,0) 100%); }
+      .txt { position: absolute; left: 120px; width: 840px; z-index: 5; text-shadow: 0 4px 18px rgba(0,0,0,.45); }
+      .kicker { font-weight: 800; font-size: 30px; letter-spacing: 7px; color: var(--amber);
+        display: flex; align-items: center; gap: 16px; }
+      .kicker i { display: inline-block; width: 64px; height: 5px; background: var(--amber); }
+      .big { font-family: "League Gothic", sans-serif; text-transform: uppercase; line-height: .88; letter-spacing: 2px; }
+      .amber { color: var(--amber); }
+      .sub { font-weight: 900; font-size: 50px; line-height: 1.1; }
+      .w { display: inline-block; }
+
+      #t-hook { top: 225px; }
+      #t-hook .big { font-size: 180px; margin-top: 14px; transform-origin: 0% 60%; }
+      .below { top: 1300px; } .below .w { background: rgba(6,33,31,.88); padding: 4px 14px; text-shadow: none; }
+      #t-ask .hl, #t-spare-sub .hl { color: var(--ground); background: var(--amber); padding: 0 14px; text-shadow: none; }
+
+      #t-spare { top: 255px; display: flex; align-items: center; gap: 44px; }
+      #t-spare .big { font-size: 250px; color: var(--amber); transform-origin: 0% 60%; }
+      #score { width: 170px; height: 170px; border: 8px solid #fff; position: relative; background: rgba(6,33,31,.65); flex: none; }
+      #score::before { content: ""; position: absolute; left: 0; top: 0; width: 76px; height: 76px;
+        border-right: 6px solid #fff; border-bottom: 6px solid #fff; }
+      #slash { position: absolute; left: 82px; top: 10px; width: 12px; height: 148px; background: var(--amber);
+        transform: rotate(28deg); transform-origin: 50% 50%; }
+      #score-n { position: absolute; left: 14px; top: 2px; font-family: "League Gothic", sans-serif; font-size: 66px; }
+
+      #t-mont { top: 280px; }
+      #t-mont .big { font-size: 210px; position: absolute; left: 0; top: 60px; white-space: nowrap; transform-origin: 0% 60%; }
+
+      #t-end { top: 250px; }
+      #t-end .big { font-size: 150px; margin-top: 14px; }
+      #t-end .big span { display: block; }
+      #end-tag { top: 1325px; font-weight: 800; font-size: 34px; letter-spacing: 6px; }
+
+      #flash { position: absolute; inset: 0; background: #fff; z-index: 9; opacity: 0; visibility: hidden; }
+      #t-look, #t-spare, #t-spare-sub, #t-mont, #m1, #m2, #m3, #t-end, #end-tag, #scrim, .cam { opacity: 0; visibility: hidden; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="17.0"
+      data-width="1080" data-height="1920" data-motion-blur="on">
+
+      <!-- blurred fill (same cuts as the band) -->
+      <div id="bg">
+        <video id="bg-a" class="clip" src="assets/footage/spare-bg.mp4" muted playsinline
+          data-start="0.0" data-duration="3.5" data-media-start="0.0" data-playback-rate="1.0" data-track-index="3"></video>
+        <video id="bg-b" class="clip" src="assets/footage/spare-bg.mp4" muted playsinline
+          data-start="3.5" data-duration="2.0" data-media-start="3.5" data-playback-rate="0.4" data-track-index="3"></video>
+        <video id="bg-c" class="clip" src="assets/footage/spare-bg.mp4" muted playsinline
+          data-start="5.5" data-duration="2.6" data-media-start="4.3" data-playback-rate="1.0" data-track-index="3"></video>
+        <video id="bg-e" class="clip" src="assets/footage/spare-bg.mp4" muted playsinline
+          data-start="13.8" data-duration="3.2" data-media-start="5.95" data-playback-rate="0.3" data-track-index="3"></video>
+      </div>
+
+      <!-- the shot: approach (1x) -> ball to the 2 pins (0.4x, punch-in) -> celebration (1x) ... end slow-mo smile (0.3x) -->
+      <div id="band"><div id="band-in">
+        <video id="v-a" class="clip" src="assets/footage/spare.mp4" muted playsinline
+          data-start="0.0" data-duration="3.5" data-media-start="0.0" data-playback-rate="1.0" data-track-index="0"></video>
+        <video id="v-b" class="clip" src="assets/footage/spare.mp4" muted playsinline
+          data-start="3.5" data-duration="2.0" data-media-start="3.5" data-playback-rate="0.4" data-track-index="0"></video>
+        <video id="v-c" class="clip" src="assets/footage/spare.mp4" muted playsinline
+          data-start="5.5" data-duration="2.6" data-media-start="4.3" data-playback-rate="1.0" data-track-index="0"></video>
+        <video id="v-e" class="clip" src="assets/footage/spare.mp4" muted playsinline
+          data-start="13.8" data-duration="3.2" data-media-start="5.95" data-playback-rate="0.3" data-track-index="0"></video>
+      </div></div>
+
+      <!-- photo montage: swing -> release -> follow-through -->
+      <div id="cam-1" class="cam"><img id="p1" class="clip" src="assets/img/p1.jpg" style="object-position:55% 50%"
+        data-start="8.1" data-duration="0.95" data-track-index="1"></div>
+      <div id="cam-2" class="cam"><img id="p2" class="clip" src="assets/img/p2.jpg" style="object-position:55% 50%"
+        data-start="9.05" data-duration="0.95" data-track-index="1"></div>
+      <div id="cam-3" class="cam"><img id="p3" class="clip" src="assets/img/p3.jpg" style="object-position:52% 50%"
+        data-start="10.0" data-duration="0.95" data-track-index="1"></div>
+      <div id="cam-4" class="cam"><img id="p4" class="clip" src="assets/img/p4.jpg" style="object-position:58% 50%"
+        data-start="10.95" data-duration="0.95" data-track-index="1"></div>
+      <div id="cam-5" class="cam"><img id="p5" class="clip" src="assets/img/p5.jpg" style="object-position:56% 50%"
+        data-start="11.9" data-duration="0.95" data-track-index="1"></div>
+      <div id="cam-6" class="cam"><img id="p6" class="clip" src="assets/img/p6.jpg" style="object-position:58% 50%"
+        data-start="12.85" data-duration="0.95" data-track-index="1"></div>
+
+      <div id="scrim" class="scrim-t"></div>
+
+      <!-- 0.0 - 5.5 hook -->
+      <div id="t-hook" class="txt">
+        <div class="kicker"><i></i><span data-var-text="team">PEHAM</span>&nbsp;·&nbsp;<span data-var-text="jersey">#26</span></div>
+        <div class="big"><span class="w">TINGGAL</span> <span class="w amber">2 PIN.</span></div>
+      </div>
+      <div id="t-ask" class="txt below sub"><span class="w">Masuk</span> <span class="w hl">ke tak?</span></div>
+      <div id="t-look" class="txt below sub"><span class="w">Tengok</span> <span class="w">betul-betul...</span></div>
+
+      <!-- 5.5 - 8.1 payoff -->
+      <div id="t-spare" class="txt">
+        <div id="score"><div id="score-n">8</div><div id="slash"></div></div>
+        <div class="big">SPARE!</div>
+      </div>
+      <div id="t-spare-sub" class="txt below sub"><span class="w">2 pin terakhir,</span> <span class="w hl">bersih.</span></div>
+
+      <!-- 8.1 - 13.8 montage words -->
+      <div id="t-mont" class="txt">
+        <div class="kicker"><i></i><span>SATU LONTARAN</span></div>
+        <div id="m1" class="big">FOKUS.</div>
+        <div id="m2" class="big amber">LONTAR.</div>
+        <div id="m3" class="big">SAMPAI HABIS.</div>
+      </div>
+
+      <!-- 13.8 - 17.0 end card -->
+      <div id="t-end" class="txt">
+        <div class="kicker"><i></i><span data-var-text="team">PEHAM</span>&nbsp;·&nbsp;<span data-var-text="jersey">#26</span></div>
+        <div class="big"><span id="e1">SPARE DULU.</span><span id="e2" class="amber">STRIKE LEPAS NI.</span></div>
+      </div>
+      <div id="end-tag" class="txt">#BOWLING &nbsp;#PEHAM26</div>
+
+      <div id="flash"></div>
+
+      <!-- sound: original lane audio, riser into the hit, impact on the pins, whooshes on cuts -->
+      <audio id="a-orig1" class="clip" src="assets/audio/spare-audio.mp3" data-start="0" data-duration="3.5"
+        data-media-start="0" data-volume="0.9" data-track-index="2"></audio>
+      <audio id="sfx-riser" class="clip" src="assets/sfx/riser.mp3" data-start="3.5" data-duration="2.0"
+        data-media-start="1.5" data-volume="0.55" data-track-index="4"></audio>
+      <audio id="sfx-hit" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="5.46" data-duration="1.6"
+        data-media-start="0" data-volume="1.0" data-track-index="5"></audio>
+      <audio id="a-orig2" class="clip" src="assets/audio/spare-audio.mp3" data-start="5.5" data-duration="2.6"
+        data-media-start="4.2" data-volume="0.95" data-track-index="2"></audio>
+      <audio id="sfx-box" class="clip" src="assets/sfx/pop.mp3" data-start="5.8" data-duration="0.5"
+        data-media-start="0" data-volume="0.6" data-track-index="6"></audio>
+      <audio id="sfx-w1" class="clip" src="assets/sfx/whoosh.mp3" data-start="7.97" data-duration="0.55"
+        data-media-start="0" data-volume="0.75" data-track-index="4"></audio>
+      <audio id="sfx-w2" class="clip" src="assets/sfx/whoosh.mp3" data-start="8.92" data-duration="0.55"
+        data-media-start="0" data-volume="0.55" data-track-index="4"></audio>
+      <audio id="sfx-w3" class="clip" src="assets/sfx/whoosh.mp3" data-start="9.87" data-duration="0.55"
+        data-media-start="0" data-volume="0.65" data-track-index="4"></audio>
+      <audio id="sfx-w4" class="clip" src="assets/sfx/whoosh.mp3" data-start="10.82" data-duration="0.55"
+        data-media-start="0" data-volume="0.55" data-track-index="4"></audio>
+      <audio id="sfx-w5" class="clip" src="assets/sfx/whoosh.mp3" data-start="11.77" data-duration="0.55"
+        data-media-start="0" data-volume="0.65" data-track-index="4"></audio>
+      <audio id="sfx-w6" class="clip" src="assets/sfx/whoosh.mp3" data-start="12.72" data-duration="0.55"
+        data-media-start="0" data-volume="0.55" data-track-index="4"></audio>
+      <audio id="sfx-w7" class="clip" src="assets/sfx/whoosh.mp3" data-start="13.67" data-duration="0.55"
+        data-media-start="0" data-volume="0.75" data-track-index="4"></audio>
+      <audio id="sfx-end" class="clip" src="assets/sfx/sparkle.mp3" data-start="14.5" data-duration="1.6"
+        data-media-start="0" data-volume="0.35" data-track-index="5"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const hide = (sel, t) => tl.set(sel, { autoAlpha: 0 }, t);
+      const show = (sel, t) => tl.set(sel, { autoAlpha: 1 }, t);
+
+      // later layers start hidden in CSS; later fromTo() tweens do not pre-render their from-state
+
+      // ---------- 0.0 HOOK (reads on frame 0) ----------
+      tl.fromTo("#band-in", { scale: 1.06 }, { scale: 1.0, duration: 3.5, ease: "power1.out" }, 0);
+      tl.fromTo("#t-hook .big", { scale: 1.12 }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);
+      tl.fromTo("#t-ask .w", { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out", stagger: 0.12 }, 0.55);
+      tl.to("#t-ask", { opacity: 0, y: 20, duration: 0.18, ease: "power2.in" }, 3.3);
+
+      // ---------- 3.5 SLOW-MO: punch in on the 2 pins ----------
+      tl.to("#band-in", { scale: 1.9, duration: 2.0, ease: "power2.inOut" }, 3.5);
+      show("#t-look", 3.5);
+      tl.fromTo("#t-look .w", { opacity: 0, filter: "blur(8px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out", stagger: 0.14 }, 3.55);
+      tl.to("#t-look", { opacity: 0, duration: 0.12 }, 5.38);
+      tl.to("#t-hook", { opacity: 0, y: -60, duration: 0.18, ease: "power3.in" }, 5.32);
+
+      // ---------- 5.5 HIT: flash + SPARE! ----------
+      tl.set("#flash", { autoAlpha: 0.95 }, 5.5);
+      tl.to("#flash", { autoAlpha: 0, duration: 0.35, ease: "power2.out" }, 5.5);
+      tl.to("#band-in", { scale: 1.0, duration: 0.45, ease: "expo.out" }, 5.5);
+      tl.to("#band", { keyframes: [ { x: -18, duration: 0.05 }, { x: 14, duration: 0.05 }, { x: -8, duration: 0.05 }, { x: 0, duration: 0.05 } ] }, 5.5);
+      show("#t-spare", 5.5);
+      tl.fromTo("#t-spare .big", { scale: 1.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "expo.out" }, 5.5);
+      tl.fromTo("#score", { scale: 0.4, opacity: 0, rotate: -12 }, { scale: 1, opacity: 1, rotate: 0, duration: 0.35, ease: "back.out(2)" }, 5.78);
+      tl.fromTo("#slash", { scaleY: 0 }, { scaleY: 1, duration: 0.22, ease: "expo.out" }, 5.95);
+      show("#t-spare-sub", 5.5);
+      tl.fromTo("#t-spare-sub .w", { opacity: 0, filter: "blur(6px)" },
+        { opacity: 1, filter: "blur(0px)", duration: 0.16, stagger: 0.12 }, 6.05);
+
+      // ---------- 8.1 whip up into the photo montage ----------
+      tl.to("#band, #t-spare, #t-spare-sub", { y: -1500, duration: 0.18, ease: "power3.in" }, 7.92);
+      show("#scrim", 8.1);
+      show("#t-mont", 8.1);
+      tl.fromTo("#t-mont .kicker", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 8.15);
+
+      const cut = [8.1, 9.05, 10.0, 10.95, 11.9, 12.85];
+      // per-cut entrance: whip up, whip left, zoom-through, whip right, zoom-through, whip left
+      const enter = [
+        [{ y: 1920 }, { y: 0 }], [{ x: 1100 }, { x: 0 }], [{ scale: 1.35 }, { scale: 1 }],
+        [{ x: -1100 }, { x: 0 }], [{ scale: 1.35 }, { scale: 1 }], [{ x: 1100 }, { x: 0 }]
+      ];
+      cut.forEach((t, i) => {
+        const c = "#cam-" + (i + 1);
+        show(c, t);
+        tl.fromTo(c, enter[i][0], Object.assign({ duration: 0.3, ease: "expo.out" }, enter[i][1]), t);
+        tl.fromTo(c + " img", { scale: 1.1 }, { scale: 1.0, duration: 0.95, ease: "none" }, t);
+        if (i < 5) hide(c, cut[i + 1] + 0.3);
+      });
+      // words: two photos each
+      [["#m1", 8.1], ["#m2", 10.0], ["#m3", 11.9]].forEach(([m, t], i) => {
+        show(m, t);
+        tl.fromTo(m, { scale: 1.25, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, t + 0.02);
+        tl.to(m, { opacity: 0, y: -40, duration: 0.14, ease: "power2.in" }, t + 1.76);
+      });
+
+      // ---------- 13.8 zoom-through back to the band: end card ----------
+      tl.to("#cam-6", { scale: 1.5, opacity: 0, duration: 0.22, ease: "power3.in" }, 13.62);
+      hide("#t-mont", 13.8);
+      tl.set("#band", { y: 0, scale: 1.3, opacity: 0 }, 13.8);
+      tl.to("#band", { scale: 1, opacity: 1, duration: 0.45, ease: "expo.out" }, 13.8);
+      tl.to("#band-in", { scale: 1.08, duration: 3.2, ease: "none" }, 13.8);
+      show("#scrim", 13.8);
+      show("#t-end", 13.8);
+      tl.fromTo("#t-end .kicker", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, 13.9);
+      tl.fromTo("#e1", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 14.0);
+      tl.fromTo("#e2", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "expo.out", transformOrigin: "0% 60%" }, 14.55);
+      tl.set("#end-tag", { autoAlpha: 0 }, 14.6);
+      tl.to("#end-tag", { autoAlpha: 0.9, duration: 0.4 }, 14.6);
+      tl.to({}, { duration: 0.01 }, 16.99);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
